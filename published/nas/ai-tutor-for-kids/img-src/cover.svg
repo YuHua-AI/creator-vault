@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2848 1600" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <defs>
+    <linearGradient id="titleG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14324F"/><stop offset="1" stop-color="#0E8FC7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景层 -->
+  <rect width="2848" height="1600" fill="#F5F9FD"/>
+  <circle cx="2700" cy="140" r="300" fill="#E3EEF8" opacity="0.5"/>
+  <circle cx="110" cy="1520" r="240" fill="#E3EEF8" opacity="0.45"/>
+
+  <!-- ===== 左侧图形区：家里 Mac 跑服务 → Wi-Fi → 平板做题 → 语音读到孩子耳朵里 ===== -->
+  <!-- 桌面线 -->
+  <line x1="180" y1="1180" x2="1450" y2="1180" stroke="#B9D4EA" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 家里的 Mac：显示器 + 服务窗口 -->
+  <rect x="280" y="380" width="580" height="440" rx="18" fill="#FFFFFF" stroke="#C9DCEF" stroke-width="2.5"/>
+  <line x1="280" y1="436" x2="860" y2="436" stroke="#E3EEF8" stroke-width="2"/>
+  <circle cx="312" cy="408" r="7" fill="#0E8FC7"/>
+  <circle cx="342" cy="408" r="7" fill="#0FA97E"/>
+  <circle cx="372" cy="408" r="7" fill="#3E7BD6"/>
+  <text x="310" y="506" font-size="26" fill="#5E7A99" font-family="Menlo, monospace">$ xiaoxing serve</text>
+  <text x="310" y="554" font-size="26" fill="#33547A"><tspan fill="#0FA97E">●</tspan> 运行中 · 数据不出家门</text>
+  <g stroke="#D5E4F0" stroke-width="3" stroke-linecap="round">
+    <line x1="310" y1="600" x2="520" y2="600"/><line x1="310" y1="624" x2="490" y2="624"/>
+    <line x1="310" y1="668" x2="560" y2="668"/><line x1="310" y1="692" x2="470" y2="692"/>
+  </g>
+  <line x1="310" y1="740" x2="600" y2="740" stroke="#0FA97E" stroke-width="4" stroke-linecap="round"/>
+  <text x="620" y="750" font-size="26" fill="#0FA97E">✓ 本地</text>
+  <!-- 显示器支架 + 底座 -->
+  <path d="M 520 820 H 600 L 622 1150 H 498 Z" fill="#EDF4FC" stroke="#C9DCEF" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="430" y="1150" width="280" height="30" rx="15" fill="#FFFFFF" stroke="#C9DCEF" stroke-width="2.5"/>
+
+  <!-- Mac → 平板：家庭局域网信号 -->
+  <path d="M 860 520 C 960 540 1080 600 1180 660" fill="none" stroke="#9CC9E8" stroke-width="3" stroke-dasharray="10 12" opacity="0.8"/>
+  <circle cx="1015" cy="600" r="6" fill="#0FA97E"/>
+  <g stroke="#0E8FC7" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M 985 600 A 30 30 0 0 1 1045 600" opacity="0.5"/>
+    <path d="M 960 600 A 55 55 0 0 1 1070 600" opacity="0.32"/>
+    <path d="M 935 600 A 80 80 0 0 1 1095 600" opacity="0.18"/>
+  </g>
+
+  <!-- 她的平板：题目 + 大按钮选项 + 绿色对勾 -->
+  <rect x="1180" y="680" width="260" height="430" rx="24" fill="#FFFFFF" stroke="#C9DCEF" stroke-width="2.5"/>
+  <text x="1210" y="760" font-size="40" font-weight="700" fill="#14324F">3 + 6 = ?</text>
+  <rect x="1205" y="790" width="180" height="48" rx="24" fill="#EAF9F4" stroke="#0FA97E" stroke-width="3"/>
+  <text x="1295" y="822" font-size="28" fill="#0FA97E" text-anchor="middle">A. 9</text>
+  <rect x="1205" y="850" width="180" height="48" rx="24" fill="#EDF4FC" stroke="#D5E4F0" stroke-width="2.5"/>
+  <text x="1295" y="882" font-size="28" fill="#5E7A99" text-anchor="middle">B. 10</text>
+  <g stroke="#0FA97E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M 1280 990 L 1305 1020 L 1355 955"/>
+  </g>
+  <circle cx="1310" cy="1082" r="8" fill="none" stroke="#C9DCEF" stroke-width="3"/>
+
+  <!-- 语音读题：平板把题念出来 -->
+  <g stroke="#0E8FC7" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M 1170 840 A 40 40 0 0 0 1170 920" opacity="0.4"/>
+    <path d="M 1170 810 A 70 70 0 0 0 1170 950" opacity="0.25"/>
+    <path d="M 1170 780 A 100 100 0 0 0 1170 980" opacity="0.12"/>
+  </g>
+
+  <!-- 孩子：坐着听题，不识字也能独立完成 -->
+  <circle cx="960" cy="1000" r="42" fill="#3E7BD6"/>
+  <rect x="905" y="1052" width="110" height="128" rx="30" fill="#EDF4FC" stroke="#3E7BD6" stroke-width="3"/>
+
+  <!-- 地点标签 -->
+  <g font-size="26" fill="#5E7A99" text-anchor="middle" letter-spacing="4">
+    <text x="560" y="1252">HOME · 家里的 MAC</text>
+    <text x="960" y="1252">VOICE · 语音读题</text>
+    <text x="1330" y="1252">PAD · 她的练习场</text>
+  </g>
+
+  <!-- ===== 右侧文字区 ===== -->
+  <rect x="1560" y="110" width="520" height="64" rx="32" fill="#FFFFFF" stroke="#C9DCEF" stroke-width="1.5"/>
+  <text x="1820" y="152" text-anchor="middle" font-size="30" fill="#33547A" letter-spacing="6">家庭自建 · AI 家教篇</text>
+
+  <text x="1560" y="420" font-size="140" font-weight="700" fill="url(#titleG)">会说话的</text>
+  <text x="1560" y="580" font-size="140" font-weight="700" fill="#14324F"><tspan fill="#0E8FC7">AI</tspan> 家教</text>
+
+  <text x="1560" y="690" font-size="38" fill="#5E7A99">实时出题 · 语音读题 · <tspan fill="#0FA97E" font-weight="600">数据全在本地</tspan></text>
+
+  <g font-size="30" fill="#33547A" font-weight="500">
+    <rect x="1560" y="760" width="380" height="90" rx="22" fill="#FFFFFF" stroke="#D5E4F0" stroke-width="1.5"/>
+    <circle cx="1610" cy="805" r="8" fill="#0E8FC7"/><text x="1636" y="816">每日一练</text>
+    <rect x="1964" y="760" width="380" height="90" rx="22" fill="#FFFFFF" stroke="#D5E4F0" stroke-width="1.5"/>
+    <circle cx="2014" cy="805" r="8" fill="#0FA97E"/><text x="2040" y="816">自由练习</text>
+    <rect x="2368" y="760" width="400" height="90" rx="22" fill="#FFFFFF" stroke="#D5E4F0" stroke-width="1.5"/>
+    <circle cx="2418" cy="805" r="8" fill="#3E7BD6"/><text x="2444" y="816">错题自动复习</text>
+  </g>
+
+  <text x="2768" y="1530" text-anchor="end" font-size="24" fill="#9DBBDA" letter-spacing="2">屿华AI · YuHua-AIPlay</text>
+</svg>

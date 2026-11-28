@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="2400" height="1350" fill="#F5F9FD"/>
+  <circle cx="2300" cy="120" r="220" fill="#E3EEF8" opacity="0.5"/>
+  <circle cx="100" cy="1250" r="200" fill="#E3EEF8" opacity="0.45"/>
+
+  <!-- 顶部胶囊 -->
+  <rect x="890" y="88" width="620" height="64" rx="32" fill="#FFFFFF" stroke="#C9DCEF" stroke-width="1.5"/>
+  <text x="1200" y="130" text-anchor="middle" font-size="30" fill="#33547A" letter-spacing="6">GRADING · 混合判分</text>
+
+  <!-- ===== 上链：口算 → 程序判分 ===== -->
+  <!-- 连线 -->
+  <line x1="680" y1="430" x2="880" y2="430" stroke="#0E8FC7" stroke-width="3.5" opacity="0.8"/>
+  <circle cx="780" cy="430" r="9" fill="#0FA97E"/>
+
+  <!-- 节点 A：口算卡 -->
+  <rect x="300" y="330" width="360" height="200" rx="14" fill="#FFFFFF" stroke="#9CC9E8" stroke-width="3"/>
+  <text x="480" y="452" text-anchor="middle" font-size="56" font-weight="700" fill="#14324F">3 + 6 = ?</text>
+
+  <!-- 节点 B：程序判分 -->
+  <rect x="900" y="330" width="360" height="200" rx="14" fill="#EAF9F4" stroke="#0FA97E" stroke-width="3"/>
+  <g stroke="#0FA97E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M 965 430 L 995 464 L 1052 396"/>
+  </g>
+  <text x="1165" y="448" text-anchor="middle" font-size="46" font-weight="700" fill="#0FA97E">100%</text>
+
+  <!-- 上链标注 -->
+  <g text-anchor="middle">
+    <text x="480" y="620" font-size="36" font-weight="700" fill="#14324F">口算 · 程序生成</text>
+    <text x="480" y="668" font-size="28" fill="#5E7A99">20 以内加减 · 答案永真</text>
+    <text x="1080" y="620" font-size="36" font-weight="700" fill="#14324F">程序判分</text>
+    <text x="1080" y="668" font-size="28" fill="#5E7A99">口算答案百分百正确</text>
+  </g>
+
+  <!-- ===== 下链：应用题 → AI 出题 → 家长审题 ===== -->
+  <!-- 连线 -->
+  <line x1="680" y1="840" x2="880" y2="840" stroke="#0E8FC7" stroke-width="3.5" opacity="0.8"/>
+  <circle cx="780" cy="840" r="9" fill="#0FA97E"/>
+  <line x1="1285" y1="840" x2="1490" y2="840" stroke="#0E8FC7" stroke-width="3.5" opacity="0.8"/>
+  <circle cx="1390" cy="840" r="9" fill="#0FA97E"/>
+
+  <!-- 节点 C：应用题卡 -->
+  <rect x="300" y="740" width="360" height="200" rx="14" fill="#FFFFFF" stroke="#9CC9E8" stroke-width="3"/>
+  <g font-size="24" fill="#33547A">
+    <text x="336" y="800">公交车上 8 位乘客</text>
+    <text x="336" y="845">下车 3 位，又上车 2 位</text>
+    <text x="336" y="890">现在车上有几位？</text>
+  </g>
+
+  <!-- 节点 D：AI 出题 -->
+  <rect x="900" y="740" width="360" height="200" rx="14" fill="#FFFFFF" stroke="#9CC9E8" stroke-width="3"/>
+  <text x="1035" y="868" text-anchor="middle" font-size="72" font-weight="700" fill="#0E8FC7">AI</text>
+  <g stroke="#0FA97E" stroke-width="5" stroke-linecap="round">
+    <line x1="1150" y1="775" x2="1150" y2="815"/>
+    <line x1="1130" y1="795" x2="1170" y2="795"/>
+  </g>
+
+  <!-- 节点 E：家长审题（放大镜，拦下废题） -->
+  <circle cx="1600" cy="840" r="95" fill="#FFFFFF" stroke="#0E8FC7" stroke-width="4"/>
+  <circle cx="1600" cy="840" r="48" fill="none" stroke="#9CC9E8" stroke-width="3"/>
+  <circle cx="1600" cy="840" r="14" fill="#0FA97E"/>
+  <line x1="1668" y1="908" x2="1740" y2="980" stroke="#0E8FC7" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#E34948" stroke-width="6" stroke-linecap="round">
+    <line x1="1722" y1="732" x2="1758" y2="768"/>
+    <line x1="1758" y1="732" x2="1722" y2="768"/>
+  </g>
+  <text x="1740" y="712" text-anchor="middle" font-size="24" fill="#E34948">废题</text>
+
+  <!-- 下链标注 -->
+  <g text-anchor="middle">
+    <text x="480" y="1030" font-size="36" font-weight="700" fill="#14324F">应用题 · AI 出题</text>
+    <text x="480" y="1078" font-size="28" fill="#5E7A99">每轮全新 · 干扰项藏心机</text>
+    <text x="1080" y="1030" font-size="36" font-weight="700" fill="#14324F">实时生成</text>
+    <text x="1080" y="1078" font-size="28" fill="#5E7A99">大模型偶尔会算错</text>
+    <text x="1600" y="1030" font-size="36" font-weight="700" fill="#14324F">家长审题</text>
+    <text x="1600" y="1078" font-size="28" fill="#5E7A99">坏题当场修正</text>
+  </g>
+
+  <!-- 底部金句框 -->
+  <rect x="600" y="1150" width="1200" height="110" rx="26" fill="#EAF6FD"/>
+  <text x="1200" y="1218" text-anchor="middle" font-size="42" font-weight="600" fill="#14324F">能程序判分的，<tspan fill="#0FA97E">绝不劳烦大模型</tspan></text>
+</svg>
