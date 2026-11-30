@@ -2,7 +2,7 @@
 title: GitHub 日榜｜合规包杀回第二，Agent 作业系统杀入前六
 post_title: GitHub 日榜｜今日涨星最快项目
 date: 2026-11-30
-status: draft
+status: published
 collection: GitHub 日榜
 tags: [GitHub, 开源日报, AI Agent]
 platform: [公众号]

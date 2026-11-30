@@ -283,7 +283,7 @@
     <line x1="178" y1="754" x2="178" y2="844" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-flow" transform="translate(248 799) scale(0.7)"/>
     <text x="316" y="790" font-size="34" font-weight="700" fill="#FFFFFF">superpowers</text>
-    <text x="316" y="826" font-size="22" fill="#8FAECB">方法论老将守住第三</text>
+    <text x="316" y="826" font-size="22" fill="#8FAECB">方法论老将退守第三</text>
     <rect x="316" y="836" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="354.5" y="855" text-anchor="middle" font-size="16" fill="#9FBFDA">方法论</text><rect x="405.03999999999996" y="836" width="124.1" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="467.1" y="855" text-anchor="middle" font-size="16" fill="#9FBFDA">Skills</text>
@@ -311,7 +311,7 @@
     <line x1="178" y1="1070" x2="178" y2="1160" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-scraper" transform="translate(248 1115) scale(0.7)"/>
     <text x="316" y="1106" font-size="34" font-weight="700" fill="#FFFFFF">firecrawl</text>
-    <text x="316" y="1142" font-size="22" fill="#8FAECB">网页知识基建守住第五</text>
+    <text x="316" y="1142" font-size="22" fill="#8FAECB">网页知识基建稳居第五</text>
     <rect x="316" y="1152" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="346.7" y="1171" text-anchor="middle" font-size="16" fill="#9FBFDA">爬虫</text><rect x="389.36" y="1152" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="427.9" y="1171" text-anchor="middle" font-size="16" fill="#9FBFDA">MCP</text>
