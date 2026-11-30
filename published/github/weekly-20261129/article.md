@@ -2,7 +2,7 @@
 title: GitHub 周榜｜本周涨星最快的 8 个开源项目，Agent 技能包承包六席
 post_title: GitHub 周榜｜8 个涨星最快项目
 date: 2026-11-30
-status: draft
+status: published
 tags: [GitHub, 开源周报, AI Agent]
 platform: [公众号]
 collection: GitHub 周榜
