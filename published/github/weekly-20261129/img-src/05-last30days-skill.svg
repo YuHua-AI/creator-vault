@@ -64,7 +64,7 @@
   <text x="110" y="1090" font-size="27" fill="#B8CCDF">Reddit、X、YouTube、HN 并行汇总</text>
   <rect x="110" y="1168" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1197" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">核心玩法</text>
-    <text x="110" y="1260" font-size="27" fill="#B8CCDF">按点赞、观看、真金白银赔率打分排序</text>
+    <text x="110" y="1260" font-size="27" fill="#B8CCDF">按点赞、观看、真金白银赔率打分</text>
   <text x="110" y="1306" font-size="27" fill="#B8CCDF">同一事件跨平台合并成一份简报</text>
   <rect x="110" y="1384" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1413" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">适用人群</text>

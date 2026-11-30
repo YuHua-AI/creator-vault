@@ -163,6 +163,21 @@
       <circle cx="8" cy="4" r="3" fill="#3EE8B0" stroke="none"/>
       <path d="M34 -14 L38 -24 L42 -14 L38 -4 Z" fill="#3EE8B0" stroke="none"/>
       <circle cx="46" cy="-2" r="3" fill="#35D0FF" stroke="none"/></g>
+    <g id="ic-ecchub" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-22" y="-22" width="44" height="44" rx="10" fill="#12294D"/>
+      <circle cx="0" cy="0" r="6.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="0" y1="-22" x2="0" y2="-36"/>
+      <line x1="22" y1="0" x2="36" y2="0"/>
+      <line x1="0" y1="22" x2="0" y2="36"/>
+      <line x1="-22" y1="0" x2="-36" y2="0"/>
+      <circle cx="0" cy="-43" r="7" fill="#12294D"/>
+      <circle cx="43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="43" r="7" fill="#12294D"/>
+      <circle cx="-43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="-43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="43" cy="0" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="0" cy="43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-43" cy="0" r="2.5" fill="#35D0FF" stroke="none"/></g>
   </defs>
 
   <rect width="1350" height="1800" fill="url(#bgGlow)"/>
@@ -180,7 +195,7 @@
   <circle cx="1190" cy="252" r="3.5" fill="#35D0FF" opacity="0.8"/>
   <circle cx="1060" cy="286" r="3" fill="#7FA8D0" opacity="0.6"/>
   <text x="675" y="268" text-anchor="middle" font-size="118" font-weight="800" letter-spacing="6" fill="url(#titleGrad)" filter="url(#glowCyan)">GitHub 周榜</text>
-  <text x="675" y="344" text-anchor="middle" font-size="36" fill="#D6E6F5">本周涨星最快的 8 个开源项目 · <tspan fill="#3EE8B0" font-weight="700">Agent 技能包承包六席</tspan></text>
+  <text x="675" y="344" text-anchor="middle" font-size="36" fill="#D6E6F5">本周涨星最快的 8 个开源项目 · <tspan fill="#3EE8B0" font-weight="700">6 个在给 Agent 发技能</tspan></text>
 
   <!-- 8 行榜单 -->
   <g>
@@ -190,7 +205,7 @@
     <line x1="178" y1="438" x2="178" y2="528" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-bughunt" transform="translate(248 483) scale(0.7)"/>
     <text x="316" y="474" font-size="34" font-weight="700" fill="#FFFFFF">Claude-BugHunter</text>
-    <text x="316" y="510" font-size="22" fill="#8FAECB">红队技能包强势登顶</text>
+    <text x="316" y="510" font-size="22" fill="#8FAECB">周涨 1.1 万星焊死榜首</text>
     <rect x="316" y="520" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="346.7" y="539" text-anchor="middle" font-size="16" fill="#9FBFDA">安全</text><rect x="389.36" y="520" width="124.1" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="451.4" y="539" text-anchor="middle" font-size="16" fill="#9FBFDA">Skills</text>
@@ -204,7 +219,7 @@
     <line x1="178" y1="596" x2="178" y2="686" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-flow" transform="translate(248 641) scale(0.7)"/>
     <text x="316" y="632" font-size="34" font-weight="700" fill="#FFFFFF">superpowers</text>
-    <text x="316" y="668" font-size="22" fill="#8FAECB">Agent 方法论稳居第二</text>
+    <text x="316" y="668" font-size="22" fill="#8FAECB">再涨 6 千星守住第二</text>
     <rect x="316" y="678" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="354.5" y="697" text-anchor="middle" font-size="16" fill="#9FBFDA">方法论</text><rect x="405.03999999999996" y="678" width="124.1" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="467.1" y="697" text-anchor="middle" font-size="16" fill="#9FBFDA">Skills</text>
@@ -218,7 +233,7 @@
     <line x1="178" y1="754" x2="178" y2="844" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-autoclip" transform="translate(248 799) scale(0.7)"/>
     <text x="316" y="790" font-size="34" font-weight="700" fill="#FFFFFF">autoclip</text>
-    <text x="316" y="826" font-size="22" fill="#8FAECB">开源版 OpusClip 杀进前三</text>
+    <text x="316" y="826" font-size="22" fill="#8FAECB">AI 剪辑黑马冲上第三</text>
     <rect x="316" y="836" width="108.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="370.2" y="855" text-anchor="middle" font-size="16" fill="#9FBFDA">AI 剪辑</text><rect x="436.4" y="836" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="467.1" y="855" text-anchor="middle" font-size="16" fill="#9FBFDA">本地</text>
@@ -232,10 +247,10 @@
     <line x1="178" y1="912" x2="178" y2="1002" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-skillfile" transform="translate(248 957) scale(0.7)"/>
     <text x="316" y="948" font-size="34" font-weight="700" fill="#FFFFFF">skills</text>
-    <text x="316" y="984" font-size="22" fill="#8FAECB">全场总星最高的技能集</text>
-    <rect x="316" y="994" width="124.1" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
-      <text x="378.0" y="1013" text-anchor="middle" font-size="16" fill="#9FBFDA">Skills</text><rect x="452.08" y="994" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
-      <text x="482.8" y="1013" text-anchor="middle" font-size="16" fill="#9FBFDA">工程</text>
+    <text x="316" y="984" font-size="22" fill="#8FAECB">33 万星老将周涨五千</text>
+    <rect x="316" y="994" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
+      <text x="354.5" y="1013" text-anchor="middle" font-size="16" fill="#9FBFDA">技能集</text><rect x="405.03999999999996" y="994" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
+      <text x="435.7" y="1013" text-anchor="middle" font-size="16" fill="#9FBFDA">工程</text>
     <text x="1226" y="968" text-anchor="end" font-size="34" font-weight="800" fill="#35D0FF">▲5,326</text>
     <text x="1226" y="1000" text-anchor="end" font-size="15" letter-spacing="2" fill="#6B8299">周涨星</text>
   </g>
@@ -246,7 +261,7 @@
     <line x1="178" y1="1070" x2="178" y2="1160" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-search30" transform="translate(248 1115) scale(0.7)"/>
     <text x="316" y="1106" font-size="34" font-weight="700" fill="#FFFFFF">last30days-skill</text>
-    <text x="316" y="1142" font-size="22" fill="#8FAECB">只搜最近 30 天的情报引擎</text>
+    <text x="316" y="1142" font-size="22" fill="#8FAECB">情报引擎周涨五千回榜</text>
     <rect x="316" y="1152" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="346.7" y="1171" text-anchor="middle" font-size="16" fill="#9FBFDA">搜索</text><rect x="389.36" y="1152" width="108.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="443.6" y="1171" text-anchor="middle" font-size="16" fill="#9FBFDA">Agent</text>
@@ -260,7 +275,7 @@
     <line x1="178" y1="1228" x2="178" y2="1318" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-minimind" transform="translate(248 1273) scale(0.7)"/>
     <text x="316" y="1264" font-size="34" font-weight="700" fill="#FFFFFF">minimind</text>
-    <text x="316" y="1300" font-size="22" fill="#8FAECB">单卡两小时炼出 64M 模型</text>
+    <text x="316" y="1300" font-size="22" fill="#8FAECB">炼自己的模型周涨四千五</text>
     <rect x="316" y="1310" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="354.5" y="1329" text-anchor="middle" font-size="16" fill="#9FBFDA">炼模型</text><rect x="405.03999999999996" y="1310" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="435.7" y="1329" text-anchor="middle" font-size="16" fill="#9FBFDA">教程</text>
@@ -272,12 +287,12 @@
     
     <text x="118" y="1454" text-anchor="middle" font-size="56" font-weight="800" fill="#7FA8D0">07</text>
     <line x1="178" y1="1386" x2="178" y2="1476" stroke="#1E3A56" stroke-width="2"/>
-    <use href="#ic-gauge" transform="translate(248 1431) scale(0.7)"/>
+    <use href="#ic-ecchub" transform="translate(248 1431) scale(0.7)"/>
     <text x="316" y="1422" font-size="34" font-weight="700" fill="#FFFFFF">ECC</text>
-    <text x="316" y="1458" font-size="22" fill="#8FAECB">Agent 工程全家桶新面孔</text>
-    <rect x="316" y="1468" width="155.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
-      <text x="393.7" y="1487" text-anchor="middle" font-size="16" fill="#9FBFDA">Agent 工程</text><rect x="483.44" y="1468" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
-      <text x="522.0" y="1487" text-anchor="middle" font-size="16" fill="#9FBFDA">新面孔</text>
+    <text x="316" y="1458" font-size="22" fill="#8FAECB">Agent 系统周涨四千回榜</text>
+    <rect x="316" y="1468" width="108.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
+      <text x="370.2" y="1487" text-anchor="middle" font-size="16" fill="#9FBFDA">Agent</text><rect x="436.4" y="1468" width="77.0" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
+      <text x="474.9" y="1487" text-anchor="middle" font-size="16" fill="#9FBFDA">工程化</text>
     <text x="1226" y="1442" text-anchor="end" font-size="34" font-weight="800" fill="#35D0FF">▲4,421</text>
     <text x="1226" y="1474" text-anchor="end" font-size="15" letter-spacing="2" fill="#6B8299">周涨星</text>
   </g>
@@ -288,7 +303,7 @@
     <line x1="178" y1="1544" x2="178" y2="1634" stroke="#1E3A56" stroke-width="2"/>
     <use href="#ic-skillgrid" transform="translate(248 1589) scale(0.7)"/>
     <text x="316" y="1580" font-size="34" font-weight="700" fill="#FFFFFF">skills</text>
-    <text x="316" y="1616" font-size="22" fill="#8FAECB">Anthropic 官方技能库</text>
+    <text x="316" y="1616" font-size="22" fill="#8FAECB">官方仓库周涨三千六</text>
     <rect x="316" y="1626" width="61.4" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="346.7" y="1645" text-anchor="middle" font-size="16" fill="#9FBFDA">官方</text><rect x="389.36" y="1626" width="124.1" height="27" rx="13.5" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.2"/>
       <text x="451.4" y="1645" text-anchor="middle" font-size="16" fill="#9FBFDA">Skills</text>

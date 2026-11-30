@@ -9,12 +9,21 @@
     <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
       <path d="M80 0H0V80" fill="none" stroke="#132440" stroke-opacity="0.35" stroke-width="1.5"/>
     </pattern>
-    <g id="ic-gauge" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M-46 26 A 46 46 0 0 1 46 26" fill="#12294D"/>
-      <path d="M-46 26 A 46 46 0 0 1 -32 -14" stroke="#3EE8B0"/>
-      <line x1="0" y1="26" x2="22" y2="-14" stroke="#3EE8B0" stroke-width="5"/>
-      <circle cx="0" cy="26" r="6" fill="#3EE8B0" stroke="none"/>
-      <line x1="-23" y1="-24" x2="-18" y2="-18"/><line x1="0" y1="-34" x2="0" y2="-26"/><line x1="23" y1="-24" x2="18" y2="-18"/></g>
+    <g id="ic-ecchub" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-22" y="-22" width="44" height="44" rx="10" fill="#12294D"/>
+      <circle cx="0" cy="0" r="6.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="0" y1="-22" x2="0" y2="-36"/>
+      <line x1="22" y1="0" x2="36" y2="0"/>
+      <line x1="0" y1="22" x2="0" y2="36"/>
+      <line x1="-22" y1="0" x2="-36" y2="0"/>
+      <circle cx="0" cy="-43" r="7" fill="#12294D"/>
+      <circle cx="43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="43" r="7" fill="#12294D"/>
+      <circle cx="-43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="-43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="43" cy="0" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="0" cy="43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-43" cy="0" r="2.5" fill="#35D0FF" stroke="none"/></g>
   </defs>
 
   <rect width="1350" height="1800" fill="url(#bgGlow)"/>
@@ -32,14 +41,14 @@
   <text x="1180" y="93" text-anchor="middle" font-size="28" font-weight="800" letter-spacing="3" fill="#7FA8D0">NO.07</text>
 
   <!-- 专属图标 -->
-  <use href="#ic-gauge" transform="translate(675 305) scale(1.6)"/>
+  <use href="#ic-ecchub" transform="translate(675 305) scale(1.6)"/>
 
   <!-- 项目名标题 + 作者·语言小字 -->
   <text x="675" y="505" text-anchor="middle" font-size="72" font-weight="800" fill="#FFFFFF">ECC</text>
   <text x="675" y="562" text-anchor="middle" font-size="26" letter-spacing="1" fill="#8FAECB">affaan-m · JavaScript</text>
 
   <!-- 一句话介绍 -->
-  <text x="675" y="655" text-anchor="middle" font-size="46" font-weight="700" fill="#3EE8B0" filter="url(#glowGreen)">给 Agent 装上完整工程流水线</text>
+  <text x="675" y="655" text-anchor="middle" font-size="46" font-weight="700" fill="#3EE8B0" filter="url(#glowGreen)">给 Agent 装一整套作业系统</text>
 
   <!-- 星数 -->
   <rect x="65" y="706" width="560" height="140" rx="18" fill="#0E2038" fill-opacity="0.9" stroke="#29527A" stroke-width="1.5"/>
@@ -56,22 +65,22 @@
   <!-- 正文三段 -->
   <rect x="110" y="952" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="981" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">项目速览</text>
-    <text x="110" y="1044" font-size="27" fill="#B8CCDF">72 个代理 + 328 个技能的工程系统</text>
-  <text x="110" y="1090" font-size="27" fill="#B8CCDF">规划、测试、实现、评审、记忆一条龙</text>
+    <text x="110" y="1044" font-size="27" fill="#B8CCDF">72 个 Agent、328 个技能、99 条命令</text>
+  <text x="110" y="1090" font-size="27" fill="#B8CCDF">记忆、安全、研究先行，一套配齐</text>
   <rect x="110" y="1168" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1197" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">核心玩法</text>
-    <text x="110" y="1260" font-size="27" fill="#B8CCDF">npx 一条命令完成全套环境安装</text>
-  <text x="110" y="1306" font-size="27" fill="#B8CCDF">AgentShield 安全扫描守住提交关</text>
+    <text x="110" y="1260" font-size="27" fill="#B8CCDF">按计划、实现、复盘的固定流程干活</text>
+  <text x="110" y="1306" font-size="27" fill="#B8CCDF">Claude Code、Codex、Cursor 都能接</text>
   <rect x="110" y="1384" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1413" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">适用人群</text>
-    <text x="110" y="1476" font-size="27" fill="#B8CCDF">想把 Agent 开发流程系统化的团队</text>
-  <text x="110" y="1522" font-size="27" fill="#B8CCDF">同时用多家编码 Agent 的人</text>
+    <text x="110" y="1476" font-size="27" fill="#B8CCDF">想把 Agent 用出工程范儿的开发者</text>
+  <text x="110" y="1522" font-size="27" fill="#B8CCDF">要给团队立 Agent 规范的负责人</text>
 
   <!-- 标签 -->
-  <rect x="383.4" y="1564" width="268.2" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
-    <text x="517.4" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">Agent 工程</text><rect x="673.5" y="1564" width="135.6" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
-    <text x="741.3" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">多工具</text><rect x="831.1" y="1564" width="135.6" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
-    <text x="898.9" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">记忆库</text>
+  <rect x="303.8" y="1564" width="400.8" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
+    <text x="504.2" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">Agent harness</text><rect x="726.6" y="1564" width="135.6" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
+    <text x="794.3" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">MIT</text><rect x="884.1" y="1564" width="162.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
+    <text x="965.2" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">多端适配</text>
 
   <!-- 底部 -->
   <line x1="64" y1="1664" x2="1286" y2="1664" stroke="#1E3A56" stroke-width="2"/>

@@ -41,7 +41,7 @@
   <text x="675" y="562" text-anchor="middle" font-size="26" letter-spacing="1" fill="#8FAECB">elementalsouls · Python</text>
 
   <!-- 一句话介绍 -->
-  <text x="675" y="655" text-anchor="middle" font-size="46" font-weight="700" fill="#3EE8B0" filter="url(#glowGreen)">681 份真实报告喂出来的猎手</text>
+  <text x="675" y="655" text-anchor="middle" font-size="46" font-weight="700" fill="#3EE8B0" filter="url(#glowGreen)">把 Claude 调成红队研究员</text>
 
   <!-- 星数 -->
   <rect x="65" y="706" width="560" height="140" rx="18" fill="#0E2038" fill-opacity="0.9" stroke="#29527A" stroke-width="1.5"/>
@@ -59,11 +59,11 @@
   <rect x="110" y="952" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="981" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">项目速览</text>
     <text x="110" y="1044" font-size="27" fill="#B8CCDF">85 个技能 + 16 个斜杠命令的红队工具箱</text>
-  <text x="110" y="1090" font-size="27" fill="#B8CCDF">打法从 681 份已披露漏洞报告提炼而来</text>
+  <text x="110" y="1090" font-size="27" fill="#B8CCDF">打法从 681 份已披露报告提炼而来</text>
   <rect x="110" y="1168" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1197" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">核心玩法</text>
     <text x="110" y="1260" font-size="27" fill="#B8CCDF">按漏洞类自动带出检测思路与绕过表</text>
-  <text x="110" y="1306" font-size="27" fill="#B8CCDF">M365、vCenter、VPN 等企业攻击链全覆盖</text>
+  <text x="110" y="1306" font-size="27" fill="#B8CCDF">M365、Okta、vCenter 等企业链全覆盖</text>
   <rect x="110" y="1384" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1413" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">适用人群</text>
     <text x="110" y="1476" font-size="27" fill="#B8CCDF">授权范围内的红队与安全工程师</text>
@@ -71,7 +71,7 @@
 
   <!-- 标签 -->
   <rect x="383.4" y="1564" width="162.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
-    <text x="464.4" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">本周榜首</text><rect x="567.4" y="1564" width="162.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
+    <text x="464.4" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">多期榜首</text><rect x="567.4" y="1564" width="162.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
     <text x="648.5" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">红队技能</text><rect x="751.5" y="1564" width="215.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
     <text x="859.1" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">24 类漏洞</text>
 

@@ -60,15 +60,15 @@
   <rect x="110" y="952" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="981" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">项目速览</text>
     <text x="110" y="1044" font-size="27" fill="#B8CCDF">一套可组合的软件开发方法论技能集</text>
-  <text x="110" y="1090" font-size="27" fill="#B8CCDF">16 种 CLI Agent 插件市场一键安装</text>
+  <text x="110" y="1090" font-size="27" fill="#B8CCDF">Claude Code 官方插件市场一键装</text>
   <rect x="110" y="1168" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1197" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">核心玩法</text>
     <text x="110" y="1260" font-size="27" fill="#B8CCDF">先问清需求，再出规格与实施计划</text>
-  <text x="110" y="1306" font-size="27" fill="#B8CCDF">拆给子代理照计划干，强制 TDD 加审查</text>
+  <text x="110" y="1306" font-size="27" fill="#B8CCDF">拆给子代理照计划干，自主跑数小时</text>
   <rect x="110" y="1384" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1413" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">适用人群</text>
     <text x="110" y="1476" font-size="27" fill="#B8CCDF">想让 Agent 按工程流程交付的团队</text>
-  <text x="110" y="1522" font-size="27" fill="#B8CCDF">用任意命令行 Agent 的独立开发者</text>
+  <text x="110" y="1522" font-size="27" fill="#B8CCDF">用任意 CLI 的独立开发者</text>
 
   <!-- 标签 -->
   <rect x="423.1" y="1564" width="188.6" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>

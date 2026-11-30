@@ -59,12 +59,12 @@
   <!-- 正文三段 -->
   <rect x="110" y="952" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="981" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">项目速览</text>
-    <text x="110" y="1044" font-size="27" fill="#B8CCDF">长视频自动找高光、重构画面出短视频</text>
+    <text x="110" y="1044" font-size="27" fill="#B8CCDF">长视频自动找高光、剪成短视频</text>
   <text x="110" y="1090" font-size="27" fill="#B8CCDF">字幕、封面、发布文案一次生成</text>
   <rect x="110" y="1168" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1197" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">核心玩法</text>
-    <text x="110" y="1260" font-size="27" fill="#B8CCDF">本地渲染不上传，零订阅零 API 费</text>
-  <text x="110" y="1306" font-size="27" fill="#B8CCDF">内置 MCP 服务，Claude 直接指挥它剪片</text>
+    <text x="110" y="1260" font-size="27" fill="#B8CCDF">本地渲染不上传，LLM 成本几毛钱</text>
+  <text x="110" y="1306" font-size="27" fill="#B8CCDF">抖音、小红书、TikTok 尺寸一键切</text>
   <rect x="110" y="1384" width="140" height="42" rx="21" fill="none" stroke="#3EE8B0" stroke-opacity="0.75" stroke-width="1.8"/>
     <text x="180" y="1413" text-anchor="middle" font-size="24" letter-spacing="4" fill="#3EE8B0">适用人群</text>
     <text x="110" y="1476" font-size="27" fill="#B8CCDF">播客、访谈、游戏主播等创作者</text>
@@ -74,7 +74,7 @@
   <rect x="423.1" y="1564" width="162.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
     <text x="504.2" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">自动剪辑</text><rect x="607.2" y="1564" width="162.1" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
     <text x="688.3" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">本地优先</text><rect x="791.3" y="1564" width="135.6" height="52" rx="26" fill="#0E2A4A" stroke="#3E6E9E" stroke-width="1.5"/>
-    <text x="859.1" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">MCP</text>
+    <text x="859.1" y="1600" text-anchor="middle" font-size="26" fill="#D6E6F5">多平台</text>
 
   <!-- 底部 -->
   <line x1="64" y1="1664" x2="1286" y2="1664" stroke="#1E3A56" stroke-width="2"/>

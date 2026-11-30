@@ -170,6 +170,22 @@ const ICONS = {
       <circle cx="8" cy="4" r="3" fill="#3EE8B0" stroke="none"/>
       <path d="M34 -14 L38 -24 L42 -14 L38 -4 Z" fill="#3EE8B0" stroke="none"/>
       <circle cx="46" cy="-2" r="3" fill="#35D0FF" stroke="none"/></g>`,
+  // Agent 作业系统：中心芯片 + 四向卫星节点（ECC 的 harness 中枢，与日榜库同款）
+  ecchub: `<g id="ic-ecchub" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-22" y="-22" width="44" height="44" rx="10" fill="#12294D"/>
+      <circle cx="0" cy="0" r="6.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="0" y1="-22" x2="0" y2="-36"/>
+      <line x1="22" y1="0" x2="36" y2="0"/>
+      <line x1="0" y1="22" x2="0" y2="36"/>
+      <line x1="-22" y1="0" x2="-36" y2="0"/>
+      <circle cx="0" cy="-43" r="7" fill="#12294D"/>
+      <circle cx="43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="43" r="7" fill="#12294D"/>
+      <circle cx="-43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="-43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="43" cy="0" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="0" cy="43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-43" cy="0" r="2.5" fill="#35D0FF" stroke="none"/></g>`,
 };
 
 module.exports = { ICONS };
