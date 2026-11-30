@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "command(node)",
+      "command(regex:node .*)",
+      "command(git -C tools/github-weekly-rank)",
+      "command(regex:git -C tools/github-weekly-rank .*)",
+      "command(git add)",
+      "command(regex:git add .*)",
+      "command(git commit)",
+      "command(regex:git commit .*)",
+      "command(git mv)",
+      "command(regex:git mv .*)",
+      "read_url(hn.algolia.com)",
+      "read_url(api.github.com)",
+      "read_url(raw.githubusercontent.com)",
+      "read_url(github.com)",
+      "read_url(forum.obsidian.md)",
+      "read_url(autosar.org)",
+      "read_url(www.vector.com)",
+      "read_url(reddit.com)"
+    ]
+  }
+}

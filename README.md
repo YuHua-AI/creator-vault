@@ -7,8 +7,8 @@ AI 生成 → 人工终审 → 排版发布的文章生产线。备份自动同�
 ```
 ideas/（选题池） ──► drafts/（AI 草稿+改稿） ──► published/（已发布）
                           │                          │
-                    Claude Code 生成/改稿      doocs/md 排版
-                    (终端或桌面 App)          http://localhost:8080
+                Claude Code / AGY 生成改稿     doocs/md 排版
+                   (终端或桌面 App)          http://localhost:8080
                                                      │
                                               粘贴公众号后台发布
                                               （勾选 AI 内容标识）
@@ -30,6 +30,6 @@ published/ ──► 站外分发（知乎/CSDN 等）：登记随专题放 publ
 
 ## 环境备忘
 
-- **AI 写作约定**在 `.claude/CLAUDE.md`（Obsidian 内不可见，用编辑器查看）——frontmatter 格式、写作规范、改稿流程都写在那里
+- **AI 写作约定（双端零侵入兼容）**：单一事实来源在 `.claude/CLAUDE.md` 与 `.claude/skills/`（Obsidian 内不可见，用编辑器查看）；**Claude Code** 直接读取 `.claude/`，**Antigravity (AGY)** 通过 `.agents/AGENTS.md`（内联 `.claude/CLAUDE.md` + 工具映射）与 `.agents/skills.json`（直接挂载 `.claude/skills`）零拷贝复用，定时/无人值守运行 AGY 时可附带 `--settings .agents/settings.json`
 - **备份**：Remotely Save 插件自动同步到 NAS（WebDAV）；`.git`/`.obsidian` 不在同步范围，完整灾备用 `git bundle create backups/vault.bundle --all`
 - **版本**：本地 git，每次实质改稿一个 commit，message 格式「文章名: 改了什么」
