@@ -1,0 +1,245 @@
+{
+  "day": "20261129",
+  "period": "2026.11.29",
+  "_source": {
+    "url": "https://git-homed.org/trending",
+    "updatedAt": "2026-11-29 10:57 UTC",
+    "window": "滚动 24 小时"
+  },
+  "subtitle": "今日涨星最快的 8 个开源项目",
+  "subtitleHighlight": "合规包杀回第二，Agent 作业系统杀入前六",
+  "cards": [
+    {
+      "file": "01-claude-bughunter",
+      "icon": "bughunt",
+      "no": 1,
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "lang": "Python",
+      "coverIntro": "红队包继续焊死榜首",
+      "coverTags": ["安全", "Skills"],
+      "pitch": "榜首今天还是它的",
+      "total": "27,804",
+      "growth": "1,367",
+      "what": [
+        "85 个技能 + 16 个斜杠命令的红队工具箱",
+        "打法从 681 份已披露报告提炼而来"
+      ],
+      "can": [
+        "按漏洞类自动带出检测思路与绕过表",
+        "M365、Okta、vCenter 等企业链全覆盖"
+      ],
+      "who": [
+        "授权范围内的红队与安全工程师",
+        "想按实战案例学 Web 安全的开发者"
+      ],
+      "tags": ["多期榜首", "红队技能", "24 类漏洞"],
+      "_research": {
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes"
+      }
+    },
+    {
+      "file": "02-app-store-compliance",
+      "icon": "appguard",
+      "no": 2,
+      "owner": "mjmirza",
+      "repo": "app-store-compliance",
+      "lang": "Shell",
+      "coverIntro": "上架合规包杀回第二",
+      "coverTags": ["合规", "上架"],
+      "pitch": "别让审核拒稿毁了上线日",
+      "total": "8,886",
+      "growth": "908",
+      "what": [
+        "128 个真实被拒案例的开源上架手册",
+        "提交前先跑一遍被拒模式体检"
+      ],
+      "can": [
+        "隐私清单、数据安全项逐条自查",
+        "App Store 和 Google Play 双端覆盖"
+      ],
+      "who": [
+        "要把 App 送上双商店的开发者",
+        "被审核理由搞得一头雾水的团队"
+      ],
+      "tags": ["128 拒审模式", "提交前体检", "双商店"],
+      "_research": {
+        "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks"
+      }
+    },
+    {
+      "file": "03-superpowers",
+      "icon": "flow",
+      "no": 3,
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "coverIntro": "方法论老将守住第三",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "让 Agent 先想清楚再写码",
+      "total": "329,413",
+      "growth": "819",
+      "what": [
+        "一套可组合的软件开发方法论技能集",
+        "Claude Code 官方插件市场一键装"
+      ],
+      "can": [
+        "先问清需求，再出规格与实施计划",
+        "拆给子代理照计划干，自主跑数小时"
+      ],
+      "who": [
+        "想让 Agent 按工程流程交付的团队",
+        "用任意 CLI 的独立开发者"
+      ],
+      "tags": ["开发方法论", "TDD", "子代理"],
+      "_research": {
+        "desc": "An agentic skills framework & software development methodology that works."
+      }
+    },
+    {
+      "file": "04-ponytail",
+      "icon": "mincode",
+      "no": 4,
+      "owner": "DietrichGebert",
+      "repo": "ponytail",
+      "lang": "JavaScript",
+      "coverIntro": "省代码老哥升到第四",
+      "coverTags": ["省代码", "Skills"],
+      "pitch": "代码砍一半，测试反而更多",
+      "total": "201,064",
+      "growth": "817",
+      "what": [
+        "先看仓库再动手，能复用就不新写",
+        "一个 SKILL.md，装进 20 个 Agent"
+      ],
+      "can": [
+        "基准里代码少 53%，Token 少 45%",
+        "带逻辑的改动必留一个小测试"
+      ],
+      "who": [
+        "被 Agent 代码洪水淹过的团队",
+        "想把审查标准固化下来的开发者"
+      ],
+      "tags": ["极简代码", "基准实测", "MIT"],
+      "_research": {
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      }
+    },
+    {
+      "file": "05-firecrawl",
+      "icon": "scraper",
+      "no": 5,
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "lang": "TypeScript",
+      "coverIntro": "网页知识基建守住第五",
+      "coverTags": ["爬虫", "MCP"],
+      "pitch": "把网页变成 Agent 能吃的 Markdown",
+      "total": "212,571",
+      "growth": "717",
+      "what": [
+        "抓取、爬站、站点地图一条龙",
+        "550+ 数据源统一一个 API 接"
+      ],
+      "can": [
+        "本地二进制就跑，不要数据库容器",
+        "一条命令注册进 Claude Code 等 MCP"
+      ],
+      "who": [
+        "给 Agent 喂网页资料的开发者",
+        "要批量抓站建知识库的团队"
+      ],
+      "tags": ["MCP", "自托管", "550+ 数据源"],
+      "_research": {
+        "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+      }
+    },
+    {
+      "file": "06-ecc",
+      "icon": "ecchub",
+      "no": 6,
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "lang": "JavaScript",
+      "coverIntro": "Agent 作业系统空降第六",
+      "coverTags": ["Agent", "工程化"],
+      "pitch": "给 Agent 装一整套作业系统",
+      "total": "312,692",
+      "growth": "700",
+      "what": [
+        "72 个 Agent、328 个技能、99 条命令",
+        "记忆、安全、研究先行，一套配齐"
+      ],
+      "can": [
+        "按计划、实现、复盘的固定流程干活",
+        "Claude Code、Codex、Cursor 都能接"
+      ],
+      "who": [
+        "想把 Agent 用出工程范儿的开发者",
+        "要给团队立 Agent 规范的负责人"
+      ],
+      "tags": ["新面孔", "多端适配", "MIT"],
+      "_research": {
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+      }
+    },
+    {
+      "file": "07-ghost-downloader-3",
+      "icon": "getdown",
+      "no": 7,
+      "owner": "XiaoYouChR",
+      "repo": "Ghost-Downloader-3",
+      "lang": "Python",
+      "coverIntro": "下载器退守第七",
+      "coverTags": ["下载器", "全平台"],
+      "pitch": "一个下载器，装下所有协议",
+      "total": "20,783",
+      "growth": "654",
+      "what": [
+        "HTTP、BT、FTP、m3u8、eD2k 全都吃",
+        "YouTube、B 站可挑清晰度和字幕"
+      ],
+      "can": [
+        "浏览器插件跟着视频出下载按钮",
+        "兼容 aria2 RPC，断点续传不丢进度"
+      ],
+      "who": [
+        "受不了装五个下载器的人",
+        "经常批量下视频和镜像源的人"
+      ],
+      "tags": ["全平台", "插件化", "aria2 RPC"],
+      "_research": {
+        "desc": "The only downloader you need. 下载器的集大成者。"
+      }
+    },
+    {
+      "file": "08-skills",
+      "icon": "skillfile",
+      "no": 8,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "真工程师技能集杀回第八",
+      "coverTags": ["技能集", "Skills"],
+      "pitch": "从我的 .agents 目录直接搬",
+      "total": "335,132",
+      "growth": "580",
+      "what": [
+        "一批真实工程里磨出来的技能",
+        "装进你自己的 Agent 目录就能用"
+      ],
+      "can": [
+        "按场景挑着装，不必整套吞下",
+        "写码、审查、发布各环节都有覆盖"
+      ],
+      "who": [
+        "想抄专业玩家配置的开发者",
+        "在搭自己技能库的 Agent 用户"
+      ],
+      "tags": ["技能集", "开箱即用", "回榜"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    }
+  ]
+}

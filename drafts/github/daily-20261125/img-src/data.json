@@ -1,0 +1,245 @@
+{
+  "day": "20261125",
+  "period": "2026.11.25",
+  "_source": {
+    "url": "https://git-homed.org/trending",
+    "updatedAt": "2026-11-25 10:58 UTC",
+    "window": "滚动 24 小时"
+  },
+  "subtitle": "今日涨星最快的 8 个开源项目",
+  "subtitleHighlight": "安全包三连榜首，CLI 生成器杀入前三",
+  "cards": [
+    {
+      "file": "01-claude-bughunter",
+      "icon": "bughunt",
+      "no": 1,
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "lang": "Python",
+      "coverIntro": "三连榜首的红队技能包",
+      "coverTags": ["安全", "Skills"],
+      "pitch": "蝉联三天，榜首还没让过",
+      "total": "22,161",
+      "growth": "1,826",
+      "what": [
+        "84 个技能 + 15 个斜杠命令的红队工具箱",
+        "打法从 681 份已披露报告提炼而来"
+      ],
+      "can": [
+        "按漏洞类自动带出检测思路与绕过表",
+        "M365、Okta、vCenter 等企业链全覆盖"
+      ],
+      "who": [
+        "授权范围内的红队与安全工程师",
+        "想按实战案例学 Web 安全的开发者"
+      ],
+      "tags": ["三连榜首", "红队技能", "24 类漏洞"],
+      "_research": {
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes"
+      }
+    },
+    {
+      "file": "02-ghost-downloader-3",
+      "icon": "getdown",
+      "no": 2,
+      "owner": "XiaoYouChR",
+      "repo": "Ghost-Downloader-3",
+      "lang": "Python",
+      "coverIntro": "下载器集大成者稳坐第二",
+      "coverTags": ["下载器", "全平台"],
+      "pitch": "一个下载器，装下所有协议",
+      "total": "17,829",
+      "growth": "1,092",
+      "what": [
+        "HTTP、BT、FTP、m3u8、eD2k 全都吃",
+        "YouTube、B 站可挑清晰度和字幕"
+      ],
+      "can": [
+        "浏览器插件跟着视频出下载按钮",
+        "兼容 aria2 RPC，断点续传不丢进度"
+      ],
+      "who": [
+        "受不了装五个下载器的人",
+        "经常批量下视频和镜像源的人"
+      ],
+      "tags": ["全平台", "插件化", "aria2 RPC"],
+      "_research": {
+        "desc": "The only downloader you need. 下载器的集大成者。"
+      }
+    },
+    {
+      "file": "03-cli-anything",
+      "icon": "terminal",
+      "no": 3,
+      "owner": "HKUDS",
+      "repo": "CLI-Anything",
+      "lang": "Python",
+      "coverIntro": "新面孔直冲第三的 CLI 生成器",
+      "coverTags": ["CLI", "Agent"],
+      "pitch": "一条命令，任意软件变 CLI",
+      "total": "65,272",
+      "growth": "1,074",
+      "what": [
+        "港大 HKUDS 出品，7 阶段流水线生成 CLI",
+        "Blender、GIMP、LibreOffice 等 18 个软件实战"
+      ],
+      "can": [
+        "2,461 个测试全过，真软件真渲染不掺水",
+        "每条命令带 --json，Agent 拿来直接用"
+      ],
+      "who": [
+        "想让 Agent 驱动专业软件的人",
+        "想给内部工具补一套 CLI 的团队"
+      ],
+      "tags": ["Agent 原生", "2461 测试", "港大出品"],
+      "_research": {
+        "desc": "CLI-Anything: Making ALL Software Agent-Native. 7-phase pipeline auto-generates complete CLIs for any software; 2,461 passing tests across 18 applications"
+      }
+    },
+    {
+      "file": "04-superpowers",
+      "icon": "flow",
+      "no": 4,
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "coverIntro": "方法论老面孔上攻一位",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "让 Agent 先想清楚再写码",
+      "total": "326,194",
+      "growth": "1,003",
+      "what": [
+        "一套可组合的软件开发方法论技能集",
+        "Claude Code 官方插件市场一键装"
+      ],
+      "can": [
+        "先问清需求，再出规格与实施计划",
+        "拆给子代理照计划干，自主跑数小时"
+      ],
+      "who": [
+        "想让 Agent 按工程流程交付的团队",
+        "用任意 CLI 的独立开发者"
+      ],
+      "tags": ["开发方法论", "TDD", "子代理"],
+      "_research": {
+        "desc": "An agentic skills framework & software development methodology that works."
+      }
+    },
+    {
+      "file": "05-firecrawl",
+      "icon": "scraper",
+      "no": 5,
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "lang": "TypeScript",
+      "coverIntro": "Agent 的网页知识基建",
+      "coverTags": ["爬虫", "MCP"],
+      "pitch": "把网页变成 Agent 能吃的 Markdown",
+      "total": "209,454",
+      "growth": "991",
+      "what": [
+        "抓取、爬站、站点地图一条龙",
+        "550+ 数据源统一一个 API 接"
+      ],
+      "can": [
+        "本地二进制就跑，不要数据库容器",
+        "一条命令注册进 Claude Code 等 MCP"
+      ],
+      "who": [
+        "给 Agent 喂网页资料的开发者",
+        "要批量抓站建知识库的团队"
+      ],
+      "tags": ["MCP", "自托管", "550+ 数据源"],
+      "_research": {
+        "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+      }
+    },
+    {
+      "file": "06-autoclip",
+      "icon": "autoclip",
+      "no": 6,
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "lang": "Python",
+      "coverIntro": "AI 剪辑连续在榜第三天",
+      "coverTags": ["AI 剪辑", "本地"],
+      "pitch": "一个链接，一键出片",
+      "total": "15,841",
+      "growth": "980",
+      "what": [
+        "长视频自动找高光、剪成短视频",
+        "字幕、封面、发布文案一次生成"
+      ],
+      "can": [
+        "本地渲染不上传，LLM 成本几毛钱",
+        "抖音、小红书、TikTok 尺寸一键切"
+      ],
+      "who": [
+        "播客、访谈、游戏主播等创作者",
+        "想批量出切片又重视隐私的人"
+      ],
+      "tags": ["自动剪辑", "本地优先", "多平台"],
+      "_research": {
+        "desc": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing."
+      }
+    },
+    {
+      "file": "07-app-store-compliance",
+      "icon": "appguard",
+      "no": 7,
+      "owner": "mjmirza",
+      "repo": "app-store-compliance",
+      "lang": "Shell",
+      "coverIntro": "上架前的拒审守门员",
+      "coverTags": ["合规", "上架"],
+      "pitch": "被拒一次赔一周，先扫再交",
+      "total": "6,191",
+      "growth": "928",
+      "what": [
+        "124 个拒审模式，每个带修法和条款号",
+        "隐私清单、Data Safety 是头两道关卡"
+      ],
+      "can": [
+        "提交命令前自动扫，高危直接拦下",
+        "一条命令装进 Claude Code 等 13 个工具"
+      ],
+      "who": [
+        "被 App Store 拒审坑过的开发者",
+        "AI 一天上百个 App 时代的小团队"
+      ],
+      "tags": ["拒审模式", "提交前拦截", "双商店"],
+      "_research": {
+        "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks"
+      }
+    },
+    {
+      "file": "08-skills",
+      "icon": "skillfile",
+      "no": 8,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "老牌技能集回落到第八",
+      "coverTags": ["Skills", "工程"],
+      "pitch": "小而能改的工程师技能集",
+      "total": "332,548",
+      "growth": "849",
+      "what": [
+        "作者日常在用的 Agent 技能直出",
+        "小巧、可改、可组合，不绑模型"
+      ],
+      "can": [
+        "Claude Code、Codex、Copilot 都能装",
+        "一条命令拷进项目，随手改成自己的"
+      ],
+      "who": [
+        "反感重流程、想留控制权的工程师",
+        "想把个人习惯沉淀成团队规范的人"
+      ],
+      "tags": ["工程师技能", "可组合", "多模型"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    }
+  ]
+}
