@@ -51,10 +51,11 @@ argument-hint: [选题文字 或 drafts/ 下的文章短名；留空则报告当
 ## 阶段 5：推帖图草稿（AI 自动执行）
 
 ```
-node .claude/skills/image-post/scripts/push-image-post.js <文章文件夹> [--title 标题] [--text 文案路径]
+node .claude/skills/image-post/scripts/push-image-post.js <文章文件夹> [--title 标题] [--text 文案路径] [--replace 旧草稿media_id]
 ```
 
-- 按正文图片引用顺序逐张传永久素材 → 建 newspic 图片消息草稿（首图即封面，文案 = 去图正文）
+- 按正文图片引用顺序逐张传永久素材 → 建 newspic 图片消息草稿（首图即封面，文案 = 去注释去图正文；article.md 里的 `<!-- … -->` 内部备注不会进读者正文）
+- 重推时带 `--replace <旧草稿media_id>`：先调 draft/delete 删旧草稿再发新的（即阶段 6 的「先删后台旧草稿再发新的」约定）
 - 前提：凭据在 `~/.config/gzh/env`（GZH_APPID / GZH_SECRET，可选 GZH_AUTHOR ≤8 字），库外永不入库；**不需要** doocs/md
 - 家宽 IP 变化报 40164：按 errmsg 里的新 IP 更新微信开发者平台白名单后重跑
 

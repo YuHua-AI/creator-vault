@@ -5,9 +5,9 @@
  * 流程：读 article.md → 按正文图片引用顺序逐张传永久素材 → draft/add 建 newspic 草稿
  *   - 首张图即帖图封面（约定 img/cover.jpg 排第一）
  *   - 标题：--title > frontmatter post_title > title（图片消息标题 ≤20 字，超长报错）
- *   - 文案：--text <文件> > 正文去图去格式后的纯文本（≤1000 字）
+ *   - 文案：--text <文件> > 正文去注释去图去格式后的纯文本（≤1000 字）
  *
- * 用法：node push-image-post.js <文章文件夹> [--title 标题] [--text 文案路径]
+ * 用法：node push-image-post.js <文章文件夹> [--title 标题] [--text 文案路径] [--replace 旧草稿media_id]
  * 依赖：~/.config/gzh/env（GZH_APPID / GZH_SECRET，可选 GZH_AUTHOR ≤8 字）
  */
 import { readFileSync, existsSync } from 'node:fs';
@@ -49,6 +49,7 @@ if (textPath) {
   caption = readFileSync(resolve(textPath), 'utf8').trim();
 } else {
   caption = body
+    .replace(/<!--[\s\S]*?-->/g, '')        // 去 HTML 注释（内部备注不进读者正文）
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')   // 去图（图单独走素材）
     .replace(/^\s*---\s*$/gm, '')           // 去分隔线
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
@@ -102,6 +103,17 @@ async function getToken() {
 }
 
 const token = await getToken();
+
+// ---------- 重推：先删旧草稿（skill 约定：先删后台旧草稿再发新的） ----------
+const replaceId = opt('replace');
+if (replaceId) {
+  const d = await (await fetch(
+    `https://api.weixin.qq.com/cgi-bin/draft/delete?access_token=${token}`,
+    { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ media_id: replaceId }) }
+  )).json();
+  if (d.errcode) apiFail(d.errcode, d.errmsg);
+  console.log(`✓ 已删旧草稿 ${replaceId}`);
+}
 
 // ---------- 逐张传永久素材（首张即封面） ----------
 console.log(`① 上传 ${imgRefs.length} 张永久素材（首张为封面）...`);
