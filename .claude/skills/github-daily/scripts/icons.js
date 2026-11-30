@@ -198,6 +198,50 @@ const ICONS = {
       <circle cx="8" cy="4" r="3" fill="#3EE8B0" stroke="none"/>
       <path d="M34 -14 L38 -24 L42 -14 L38 -4 Z" fill="#3EE8B0" stroke="none"/>
       <circle cx="46" cy="-2" r="3" fill="#35D0FF" stroke="none"/></g>`,
+  // 上架守门员：手机 + 盾牌带勾（app-store-compliance 提交前拦截）
+  appguard: `<g id="ic-appguard" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-56" y="-30" width="40" height="66" rx="9" fill="#12294D"/>
+      <line x1="-46" y1="26" x2="-26" y2="26"/>
+      <circle cx="-36" cy="-12" r="4.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="-36" cy="4" r="4.5" fill="#35D0FF" stroke="none"/>
+      <path d="M16 -44 H54 V-8 Q54 18 35 30 Q16 18 16 -8 Z" fill="#12294D"/>
+      <path d="M26 -18 L34 -9 L46 -26" stroke="#3EE8B0" stroke-width="4"/></g>`,
+  // 编辑级图表：画布 + 两节点一带箭头连线（diagram-design 自成一体的图）
+  diagram: `<g id="ic-diagram" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-42" width="108" height="84" rx="10" fill="#12294D"/>
+      <rect x="-40" y="-30" width="34" height="22" rx="5" stroke="#5B8CFF"/>
+      <rect x="8" y="8" width="34" height="22" rx="5" fill="#3EE8B0" fill-opacity="0.25" stroke="#3EE8B0"/>
+      <path d="M-23 -8 V-1 H25 V8"/>
+      <path d="M20 3 L25 8 L30 3" stroke="#3EE8B0"/>
+      <line x1="-34" y1="16" x2="-8" y2="16" stroke="#5B8CFF" opacity="0.7"/>
+      <line x1="-34" y1="27" x2="-18" y2="27" stroke="#5B8CFF" opacity="0.45"/></g>`,
+  // 少写代码：代码窗里被划掉的行只留一行（ponytail 的懒人老哥）
+  mincode: `<g id="ic-mincode" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-38" width="108" height="76" rx="9" fill="#12294D"/>
+      <line x1="-54" y1="-20" x2="54" y2="-20"/>
+      <circle cx="-44" cy="-29" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-35" cy="-29" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="-38" y1="-6" x2="16" y2="-6" stroke="#5B8CFF" opacity="0.55"/>
+      <line x1="-46" y1="-13" x2="24" y2="1" stroke="#5B8CFF" opacity="0.35" stroke-width="2.5"/>
+      <line x1="-38" y1="12" x2="6" y2="12" stroke="#5B8CFF" opacity="0.55"/>
+      <line x1="-46" y1="5" x2="14" y2="19" stroke="#5B8CFF" opacity="0.35" stroke-width="2.5"/>
+      <line x1="-38" y1="29" x2="22" y2="29" stroke="#3EE8B0" stroke-width="4.5"/></g>`,
+  // Agent 作业系统：中心芯片 + 四向卫星节点（ECC 的 harness 中枢）
+  ecchub: `<g id="ic-ecchub" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-22" y="-22" width="44" height="44" rx="10" fill="#12294D"/>
+      <circle cx="0" cy="0" r="6.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="0" y1="-22" x2="0" y2="-36"/>
+      <line x1="22" y1="0" x2="36" y2="0"/>
+      <line x1="0" y1="22" x2="0" y2="36"/>
+      <line x1="-22" y1="0" x2="-36" y2="0"/>
+      <circle cx="0" cy="-43" r="7" fill="#12294D"/>
+      <circle cx="43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="43" r="7" fill="#12294D"/>
+      <circle cx="-43" cy="0" r="7" fill="#12294D"/>
+      <circle cx="0" cy="-43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="43" cy="0" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="0" cy="43" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-43" cy="0" r="2.5" fill="#35D0FF" stroke="none"/></g>`,
 };
 
 module.exports = { ICONS };

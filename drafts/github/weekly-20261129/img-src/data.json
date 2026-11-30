@@ -1,0 +1,245 @@
+{
+  "week": "20261129",
+  "period": "2026.11.22 – 2026.11.29",
+  "_source": {
+    "url": "https://git-homed.org/weekly",
+    "updatedAt": "2026-11-29 10:57 UTC",
+    "window": "滚动 7 天"
+  },
+  "subtitle": "本周涨星最快的 8 个开源项目",
+  "subtitleHighlight": "Agent 技能包承包六席",
+  "cards": [
+    {
+      "file": "01-claude-bughunter",
+      "icon": "bughunt",
+      "no": 1,
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "lang": "Python",
+      "coverIntro": "红队技能包强势登顶",
+      "coverTags": ["安全", "Skills"],
+      "pitch": "681 份真实报告喂出来的猎手",
+      "total": "27,804",
+      "growth": "11,632",
+      "what": [
+        "85 个技能 + 16 个斜杠命令的红队工具箱",
+        "打法从 681 份已披露漏洞报告提炼而来"
+      ],
+      "can": [
+        "按漏洞类自动带出检测思路与绕过表",
+        "M365、vCenter、VPN 等企业攻击链全覆盖"
+      ],
+      "who": [
+        "授权范围内的红队与安全工程师",
+        "想按实战案例学 Web 安全的开发者"
+      ],
+      "tags": ["本周榜首", "红队技能", "24 类漏洞"],
+      "_research": {
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes"
+      }
+    },
+    {
+      "file": "02-superpowers",
+      "icon": "flow",
+      "no": 2,
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "coverIntro": "Agent 方法论稳居第二",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "让 Agent 先想清楚再写码",
+      "total": "329,413",
+      "growth": "6,184",
+      "what": [
+        "一套可组合的软件开发方法论技能集",
+        "16 种 CLI Agent 插件市场一键安装"
+      ],
+      "can": [
+        "先问清需求，再出规格与实施计划",
+        "拆给子代理照计划干，强制 TDD 加审查"
+      ],
+      "who": [
+        "想让 Agent 按工程流程交付的团队",
+        "用任意命令行 Agent 的独立开发者"
+      ],
+      "tags": ["开发方法论", "TDD", "子代理"],
+      "_research": {
+        "desc": "An agentic skills framework & software development methodology that works."
+      }
+    },
+    {
+      "file": "03-autoclip",
+      "icon": "autoclip",
+      "no": 3,
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "lang": "Python",
+      "coverIntro": "开源版 OpusClip 杀进前三",
+      "coverTags": ["AI 剪辑", "本地"],
+      "pitch": "一个链接，一键出片",
+      "total": "18,366",
+      "growth": "5,360",
+      "what": [
+        "长视频自动找高光、重构画面出短视频",
+        "字幕、封面、发布文案一次生成"
+      ],
+      "can": [
+        "本地渲染不上传，零订阅零 API 费",
+        "内置 MCP 服务，Claude 直接指挥它剪片"
+      ],
+      "who": [
+        "播客、访谈、游戏主播等创作者",
+        "想批量出切片又重视隐私的人"
+      ],
+      "tags": ["自动剪辑", "本地优先", "MCP"],
+      "_research": {
+        "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions."
+      }
+    },
+    {
+      "file": "04-skills",
+      "icon": "skillfile",
+      "no": 4,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "全场总星最高的技能集",
+      "coverTags": ["Skills", "工程"],
+      "pitch": "小而能改的工程师技能集",
+      "total": "335,132",
+      "growth": "5,326",
+      "what": [
+        "作者日常在用的 Agent 技能直出",
+        "小巧、可改、可组合，不绑任何模型"
+      ],
+      "can": [
+        "/grill-me 先拷问需求，再动手写码",
+        "一条命令拷进项目，随手改成自己的"
+      ],
+      "who": [
+        "反感重流程、想留控制权的工程师",
+        "想把个人习惯沉淀成团队规范的人"
+      ],
+      "tags": ["工程师技能", "可组合", "多模型"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    },
+    {
+      "file": "05-last30days-skill",
+      "icon": "search30",
+      "no": 5,
+      "owner": "mvanhorn",
+      "repo": "last30days-skill",
+      "lang": "Python",
+      "coverIntro": "只搜最近 30 天的情报引擎",
+      "coverTags": ["搜索", "Agent"],
+      "pitch": "搜人，不搜编辑挑过的网页",
+      "total": "77,087",
+      "growth": "5,043",
+      "what": [
+        "AI Agent 跑的跨平台近 30 天检索",
+        "Reddit、X、YouTube、HN 并行汇总"
+      ],
+      "can": [
+        "按点赞、观看、真金白银赔率打分排序",
+        "同一事件跨平台合并成一份简报"
+      ],
+      "who": [
+        "做尽调、见人前想摸清近况的人",
+        "追 AI 动态嫌资讯滞后的人"
+      ],
+      "tags": ["AI 搜索", "多平台", "简报"],
+      "_research": {
+        "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+      }
+    },
+    {
+      "file": "06-minimind",
+      "icon": "minimind",
+      "no": 6,
+      "owner": "jingyaogong",
+      "repo": "minimind",
+      "lang": "Python",
+      "coverIntro": "单卡两小时炼出 64M 模型",
+      "coverTags": ["炼模型", "教程"],
+      "pitch": "两小时，从 0 训出你的大模型",
+      "total": "72,716",
+      "growth": "4,565",
+      "what": [
+        "从 tokenizer 到 RLHF 全链路手写复现",
+        "结构对齐 Qwen3，算法 PyTorch 原生"
+      ],
+      "can": [
+        "mini 数据约 3 元、2 小时训出对话模型",
+        "预训练、SFT、LoRA、DPO 逐阶可跑"
+      ],
+      "who": [
+        "想搞懂 LLM 底层实现的学习者",
+        "不愿只会调包的算法工程师"
+      ],
+      "tags": ["从 0 训练", "LoRA", "MoE"],
+      "_research": {
+        "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+      }
+    },
+    {
+      "file": "07-ecc",
+      "icon": "gauge",
+      "no": 7,
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "lang": "JavaScript",
+      "coverIntro": "Agent 工程全家桶新面孔",
+      "coverTags": ["Agent 工程", "新面孔"],
+      "pitch": "给 Agent 装上完整工程流水线",
+      "total": "312,692",
+      "growth": "4,421",
+      "what": [
+        "72 个代理 + 328 个技能的工程系统",
+        "规划、测试、实现、评审、记忆一条龙"
+      ],
+      "can": [
+        "npx 一条命令完成全套环境安装",
+        "AgentShield 安全扫描守住提交关"
+      ],
+      "who": [
+        "想把 Agent 开发流程系统化的团队",
+        "同时用多家编码 Agent 的人"
+      ],
+      "tags": ["Agent 工程", "多工具", "记忆库"],
+      "_research": {
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+      }
+    },
+    {
+      "file": "08-skills",
+      "icon": "skillgrid",
+      "no": 8,
+      "owner": "anthropics",
+      "repo": "skills",
+      "lang": "Python",
+      "coverIntro": "Anthropic 官方技能库",
+      "coverTags": ["官方", "Skills"],
+      "pitch": "官方维护的 Agent 技能零件库",
+      "total": "202,099",
+      "growth": "3,625",
+      "what": [
+        "Anthropic 官方维护的技能公共仓库",
+        "文档、创意、企业沟通各领域都有"
+      ],
+      "can": [
+        "docx、pdf、pptx、xlsx 技能开箱即用",
+        "照 SKILL.md 规范写你自己的技能"
+      ],
+      "who": [
+        "想给 Claude 加专项能力的开发者",
+        "设计技能想对齐官方规范的作者"
+      ],
+      "tags": ["Anthropic 官方", "SKILL.md", "开源"],
+      "_research": {
+        "desc": "Public repository for Agent Skills"
+      }
+    }
+  ]
+}
