@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350">
+  <defs>
+    <radialGradient id="bgGlow" cx="70%" cy="16%" r="80%">
+      <stop offset="0%" stop-color="#EAF1F8"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </radialGradient>
+    <radialGradient id="softL" cx="8%" cy="92%" r="50%">
+      <stop offset="0%" stop-color="#DCE9F4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DCE9F4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#D8E4EE" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+    <filter id="glowC" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#0E8AC8"/></filter>
+    <filter id="glowG" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#0FA97E"/></filter>
+    <filter id="glowB" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#2A6FA8"/></filter>
+  </defs>
+
+  <rect width="2400" height="1350" fill="#F5F8FB"/>
+  <rect width="2400" height="1350" fill="url(#bgGlow)"/>
+  <rect width="2400" height="1350" fill="url(#softL)"/>
+  <rect width="2400" height="1350" fill="url(#grid)"/>
+
+  <g fill="#8FB0C8">
+    <circle cx="200" cy="280" r="3" opacity="0.4"/>
+    <circle cx="620" cy="210" r="2.5" opacity="0.3"/>
+    <circle cx="960" cy="960" r="3" opacity="0.35"/>
+    <circle cx="1520" cy="230" r="3" opacity="0.3"/>
+    <circle cx="2180" cy="270" r="2.5" opacity="0.4"/>
+    <circle cx="2250" cy="940" r="3" opacity="0.3"/>
+  </g>
+
+  <!-- 顶部胶囊 -->
+  <rect x="860" y="86" width="680" height="64" rx="32" fill="#FDFEFF" stroke="#9DB8CE" stroke-width="1.5"/>
+  <text x="1200" y="129" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="30" letter-spacing="5" fill="#23405C">FIX · 账号改区三步闭环</text>
+
+  <!-- N1：核对出口 -->
+  <g filter="url(#glowC)">
+    <rect x="170" y="420" width="340" height="270" rx="22" fill="#FDFEFF" stroke="#0E8AC8" stroke-width="4"/>
+  </g>
+  <rect x="206" y="458" width="268" height="44" rx="10" fill="#EDF4FA"/>
+  <text x="340" y="489" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#0E8AC8">ipleak.net</text>
+  <circle cx="234" cy="552" r="10" fill="#0FA97E"/>
+  <text x="260" y="560" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#23405C">IPv4：US · CA</text>
+  <circle cx="234" cy="608" r="10" fill="#0FA97E"/>
+  <text x="260" y="616" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#23405C">WebRTC 一致</text>
+  <text x="340" y="790" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="36" font-weight="700" fill="#14293E">01 核对出口</text>
+  <text x="340" y="838" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#5A7896">先对齐目标州</text>
+
+  <!-- N2：提交表单 -->
+  <g filter="url(#glowB)">
+    <rect x="740" y="420" width="340" height="270" rx="22" fill="#FDFEFF" stroke="#2A6FA8" stroke-width="4"/>
+  </g>
+  <rect x="776" y="458" width="268" height="44" rx="10" fill="#EDF4FA"/>
+  <text x="910" y="489" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="24" font-weight="700" fill="#2A6FA8">美国 · 加利福尼亚州</text>
+  <rect x="786" y="534" width="28" height="28" rx="6" fill="#0E8AC8"/>
+  <path d="M792 548 l6 6 l12 -13" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="830" y="557" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="24" fill="#23405C">勾选官方对应理由</text>
+  <rect x="776" y="596" width="140" height="44" rx="10" fill="#0E8AC8"/>
+  <text x="846" y="626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">提交表单</text>
+  <text x="910" y="790" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="36" font-weight="700" fill="#14293E">02 改关联地区</text>
+  <text x="910" y="838" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#5A7896">Google 官方申请表</text>
+
+  <!-- N3：支付地址 -->
+  <g filter="url(#glowB)">
+    <rect x="1320" y="420" width="340" height="270" rx="22" fill="#FDFEFF" stroke="#2A6FA8" stroke-width="4"/>
+  </g>
+  <rect x="1356" y="458" width="268" height="44" rx="10" fill="#EDF4FA"/>
+  <text x="1490" y="489" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#2A6FA8">pay.google.com</text>
+  <text x="1490" y="562" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="28" font-weight="700" fill="#14293E">Oregon 俄勒冈州</text>
+  <rect x="1360" y="594" width="260" height="46" rx="23" fill="#EDF9F4" stroke="#0FA97E" stroke-width="2.5"/>
+  <text x="1490" y="625" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="24" font-weight="700" fill="#0FA97E">免税州省 7%~10%</text>
+  <text x="1490" y="790" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="36" font-weight="700" fill="#14293E">03 同步账单</text>
+  <text x="1490" y="838" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#5A7896">账单与税区一起配好</text>
+
+  <!-- N4：邮件生效 -->
+  <g filter="url(#glowG)">
+    <rect x="1890" y="420" width="340" height="270" rx="22" fill="#FDFEFF" stroke="#0FA97E" stroke-width="4"/>
+  </g>
+  <!-- 信封图标 -->
+  <rect x="1975" y="470" width="170" height="110" rx="14" fill="#EDF9F4" stroke="#0FA97E" stroke-width="3.5"/>
+  <path d="M1982 478 L2060 536 L2138 478" fill="none" stroke="#0FA97E" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="2138" cy="472" r="22" fill="#0FA97E"/>
+  <path d="M2129 472 l6 6 l12 -13" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="2060" y="642" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" fill="#0FA97E">0.5 ~ 1 小时审核通过</text>
+  <text x="2060" y="790" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="36" font-weight="700" fill="#14293E">04 重登解锁</text>
+  <text x="2060" y="838" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#5A7896">客户端与 agy 均可登</text>
+
+  <!-- 连线 1->2 -->
+  <path d="M518 555 C 590 520 660 590 732 555" fill="none" stroke="#0E8AC8" stroke-width="3.5"/>
+  <circle cx="518" cy="555" r="8" fill="#F5F8FB" stroke="#14293E" stroke-width="3"/>
+  <circle cx="732" cy="555" r="8" fill="#F5F8FB" stroke="#14293E" stroke-width="3"/>
+  <circle cx="625" cy="555" r="5" fill="#0FA97E"/>
+
+  <!-- 连线 2->3 -->
+  <path d="M1088 555 C 1160 520 1240 590 1312 555" fill="none" stroke="#0E8AC8" stroke-width="3.5"/>
+  <circle cx="1088" cy="555" r="8" fill="#F5F8FB" stroke="#14293E" stroke-width="3"/>
+  <circle cx="1312" cy="555" r="8" fill="#F5F8FB" stroke="#14293E" stroke-width="3"/>
+  <circle cx="1200" cy="555" r="5" fill="#0FA97E"/>
+
+  <!-- 连线 3->4 -->
+  <path d="M1668 555 C 1740 520 1810 590 1882 555" fill="none" stroke="#0FA97E" stroke-width="3.5"/>
+  <circle cx="1668" cy="555" r="8" fill="#F5F8FB" stroke="#14293E" stroke-width="3"/>
+  <circle cx="1882" cy="555" r="8" fill="#F5F8FB" stroke="#14293E" stroke-width="3"/>
+  <circle cx="1775" cy="555" r="5" fill="#0FA97E"/>
+
+  <!-- 底部金句 -->
+  <text x="1200" y="1185" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="46" font-weight="800" fill="#14293E">出口对齐账号区，<tspan fill="#0FA97E">审核一次过</tspan></text>
+</svg>
