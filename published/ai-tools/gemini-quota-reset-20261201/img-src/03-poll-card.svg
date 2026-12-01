@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 1800">
+  <defs>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.5" fill="#D5CCB9" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="1350" height="1800" fill="#F6F1E7"/>
+  <rect width="1350" height="1800" fill="url(#dots)"/>
+  <rect x="0" y="0" width="1350" height="14" fill="#1A1917"/>
+  <rect x="0" y="0" width="420" height="14" fill="#1A8455"/>
+
+  <!-- 顶部栏 -->
+  <rect x="90" y="76" width="310" height="58" rx="29" fill="#1A8455"/>
+  <text x="245" y="114" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#FFFFFF">03 / 评论区报数</text>
+  <text x="1260" y="114" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#7A7267">INTERACTION POLL</text>
+
+  <!-- 主提问标题 -->
+  <text x="90" y="275" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="86" font-weight="800" fill="#1A1917">突袭重置之前</text>
+  <text x="90" y="384" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="86" font-weight="800" fill="#DF4E26">你还剩多少余量？</text>
+  <text x="90" y="466" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="36" fill="#5E574E">评论区直接扣字母，看看今天谁最赚、谁最亏</text>
+
+  <!-- 选项 A -->
+  <rect x="102" y="544" width="1170" height="254" rx="24" fill="#D5E4DC"/>
+  <rect x="90" y="532" width="1170" height="254" rx="24" fill="#FFFDF9" stroke="#1A1917" stroke-width="3"/>
+  <rect x="136" y="582" width="106" height="106" rx="22" fill="#1A8455"/>
+  <text x="189" y="655" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="58" font-weight="800" fill="#FFFFFF">A</text>
+  <text x="280" y="624" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="40" font-weight="800" fill="#1A1917">早就刷空了，原地满血血赚</text>
+  <text x="280" y="684" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="30" fill="#5E574E">重度玩家狂喜，直接放开继续跑 Gemini 4 Neon</text>
+  <!-- 迷你条 A -->
+  <rect x="280" y="718" width="220" height="20" rx="10" fill="#E3ECE7"/>
+  <text x="520" y="736" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#1A8455">0% → 100%</text>
+
+  <!-- 选项 B -->
+  <rect x="102" y="844" width="1170" height="254" rx="24" fill="#D6DDF0"/>
+  <rect x="90" y="832" width="1170" height="254" rx="24" fill="#FFFDF9" stroke="#1A1917" stroke-width="3"/>
+  <rect x="136" y="882" width="106" height="106" rx="22" fill="#3653C7"/>
+  <text x="189" y="955" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="58" font-weight="800" fill="#FFFFFF">B</text>
+  <text x="280" y="924" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="40" font-weight="800" fill="#1A1917">还剩 50% ~ 80%，小亏但能接受</text>
+  <text x="280" y="984" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="30" fill="#5E574E">用了一截不算白省，权当官方提前续杯</text>
+  <!-- 迷你条 B -->
+  <rect x="280" y="1018" width="220" height="20" rx="10" fill="#E4E9F7"/>
+  <rect x="280" y="1018" width="142" height="20" rx="10" fill="#3653C7"/>
+  <text x="520" y="1036" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#3653C7">65% → 100%</text>
+
+  <!-- 选项 C（高亮作者同款） -->
+  <rect x="102" y="1144" width="1170" height="254" rx="24" fill="#ECC7BA"/>
+  <rect x="90" y="1132" width="1170" height="254" rx="24" fill="#FFFDF9" stroke="#DF4E26" stroke-width="4"/>
+  <rect x="136" y="1182" width="106" height="106" rx="22" fill="#DF4E26"/>
+  <text x="189" y="1255" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="58" font-weight="800" fill="#FFFFFF">C</text>
+  <text x="280" y="1224" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="40" font-weight="800" fill="#1A1917">剩 90%+ 仓鼠党，感觉血亏</text>
+  <rect x="1016" y="1182" width="198" height="44" rx="22" fill="#FDEEE8"/>
+  <text x="1115" y="1212" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="22" font-weight="700" fill="#DF4E26">作者本人在此</text>
+  <text x="280" y="1284" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="30" fill="#8C3318">早知道昨晚就不省了，先来评论区抱个团</text>
+  <!-- 迷你条 C -->
+  <rect x="280" y="1318" width="220" height="20" rx="10" fill="#F5DFD7"/>
+  <rect x="280" y="1318" width="202" height="20" rx="10" fill="#DF4E26"/>
+  <text x="520" y="1336" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#DF4E26">92% → 100%</text>
+
+  <!-- 底部评论区引导黑条 -->
+  <rect x="90" y="1464" width="1170" height="156" rx="24" fill="#1A1917"/>
+  <text x="675" y="1532" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="38" font-weight="800" fill="#F6F1E7">评论区扣 <tspan fill="#FF845C">A / B / C</tspan> 报个余量</text>
+  <text x="675" y="1584" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="28" fill="#C4BCB0">顺便聊聊 3.8 Flash 下线后，你现在主力切到了哪个模型</text>
+
+  <!-- 页脚 -->
+  <text x="90" y="1720" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#7A7267">屿华AI · 零基础玩转科技工具</text>
+  <text x="1260" y="1720" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="26" font-weight="700" fill="#7A7267">04 / 04</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 1800">
+  <defs>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.5" fill="#D5CCB9" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <!-- 暖米白杂志纸底 -->
+  <rect width="1350" height="1800" fill="#F6F1E7"/>
+  <rect width="1350" height="1800" fill="url(#dots)"/>
+  <!-- 顶部装饰细条 -->
+  <rect x="0" y="0" width="1350" height="14" fill="#1A1917"/>
+  <rect x="0" y="0" width="420" height="14" fill="#DF4E26"/>
+
+  <!-- 顶部元信息栏 -->
+  <rect x="90" y="76" width="330" height="58" rx="29" fill="#1A1917"/>
+  <text x="255" y="114" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#F6F1E7">AI 碎碎念 · 12.01</text>
+  <text x="1260" y="114" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#7A7267">ANTIGRAVITY / GEMINI 4</text>
+
+  <!-- 主标题区 -->
+  <text x="90" y="295" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="98" font-weight="800" fill="#1A1917">Gemini 突袭</text>
+  <text x="90" y="418" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="98" font-weight="800" fill="#DF4E26">原地重置额度</text>
+  <text x="90" y="505" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="40" font-weight="600" fill="#524C44">没提前打招呼，手里还剩 90%+ 的我反倒亏了</text>
+
+  <!-- 主对比视觉大卡片（带复古硬阴影） -->
+  <rect x="104" y="592" width="1170" height="780" rx="28" fill="#DED5C5"/>
+  <rect x="90" y="578" width="1170" height="780" rx="28" fill="#FFFDF9" stroke="#1A1917" stroke-width="3.5"/>
+
+  <!-- 卡片内页眉 -->
+  <text x="140" y="644" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#7A7267">QUOTA RESET · 同样回满 100%，体感差十倍</text>
+  <line x1="140" y1="672" x2="1210" y2="672" stroke="#E7DFD2" stroke-width="2"/>
+
+  <!-- 对比块 A：重度玩家 -->
+  <rect x="140" y="706" width="1070" height="284" rx="20" fill="#EBF6F0" stroke="#B6DEC9" stroke-width="2"/>
+  <text x="182" y="766" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" font-weight="800" fill="#1A1917">重度刷空党（早用光了）</text>
+  <rect x="936" y="728" width="234" height="50" rx="25" fill="#1A8455"/>
+  <text x="1053" y="762" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">白赚 +100%</text>
+
+  <!-- 进度条 A：0% -> 100% -->
+  <text x="182" y="838" font-family="'Menlo','SF Mono',monospace" font-size="30" font-weight="700" fill="#7A7267">0%</text>
+  <rect x="256" y="810" width="320" height="36" rx="18" fill="#DCE4DF" stroke="#B8C7BF" stroke-width="2"/>
+  <text x="646" y="838" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#1A8455">RESET →</text>
+  <rect x="720" y="810" width="340" height="36" rx="18" fill="#1A8455"/>
+  <text x="1080" y="838" font-family="'Menlo','SF Mono',monospace" font-size="30" font-weight="800" fill="#1A8455">100%</text>
+
+  <text x="182" y="942" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="30" fill="#2E5E48">计数器直接归零，白捡一整管满血新额度</text>
+
+  <!-- 对比块 B：省着用仓鼠党 -->
+  <rect x="140" y="1024" width="1070" height="292" rx="20" fill="#FDEEE8" stroke="#F0BFA9" stroke-width="2.5"/>
+  <text x="182" y="1084" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" font-weight="800" fill="#1A1917">省着用仓鼠党（今天的我）</text>
+  <rect x="920" y="1046" width="250" height="50" rx="25" fill="#DF4E26"/>
+  <text x="1045" y="1080" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">感觉亏了一轮</text>
+
+  <!-- 进度条 B：92% -> 100% -->
+  <text x="182" y="1158" font-family="'Menlo','SF Mono',monospace" font-size="30" font-weight="800" fill="#DF4E26">92%</text>
+  <rect x="268" y="1130" width="308" height="36" rx="18" fill="#F2D8CE"/>
+  <rect x="268" y="1130" width="282" height="36" rx="18" fill="#DF4E26"/>
+  <text x="646" y="1158" text-anchor="middle" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" fill="#DF4E26">RESET →</text>
+  <rect x="720" y="1130" width="340" height="36" rx="18" fill="#DF4E26" opacity="0.28"/>
+  <rect x="1030" y="1130" width="30" height="36" rx="14" fill="#DF4E26"/>
+  <text x="1080" y="1158" font-family="'Menlo','SF Mono',monospace" font-size="30" font-weight="800" fill="#DF4E26">100%</text>
+
+  <text x="182" y="1264" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="30" fill="#8C3318">平时扣扣搜搜，连放开造一波的通知都没收到</text>
+
+  <!-- 底部要点胶囊 -->
+  <g font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" fill="#1A1917">
+    <rect x="90" y="1430" width="318" height="64" rx="32" fill="#FFFDF9" stroke="#1A1917" stroke-width="2.5"/>
+    <text x="249" y="1471" text-anchor="middle">全员额度清零重置</text>
+
+    <rect x="434" y="1430" width="404" height="64" rx="32" fill="#FFFDF9" stroke="#1A1917" stroke-width="2.5"/>
+    <text x="636" y="1471" text-anchor="middle">3.8 Flash / 4 Argon 下线</text>
+
+    <rect x="864" y="1430" width="396" height="64" rx="32" fill="#FFFDF9" stroke="#1A1917" stroke-width="2.5"/>
+    <text x="1062" y="1471" text-anchor="middle">ToS 解绑不连坐主号</text>
+  </g>
+
+  <!-- 底部滑动引导与落款 -->
+  <line x1="90" y1="1564" x2="1260" y2="1564" stroke="#D5CCB9" stroke-width="2"/>
+  <text x="90" y="1640" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" font-weight="700" fill="#1A1917">右滑看今天 3 条硬变化 + 评论区投票 →</text>
+  <text x="90" y="1720" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#7A7267">屿华AI · 零基础玩转科技工具</text>
+  <text x="1260" y="1720" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="26" font-weight="700" fill="#7A7267">01 / 04</text>
+</svg>

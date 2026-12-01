@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 1800">
+  <defs>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.5" fill="#D5CCB9" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="1350" height="1800" fill="#F6F1E7"/>
+  <rect width="1350" height="1800" fill="url(#dots)"/>
+  <rect x="0" y="0" width="1350" height="14" fill="#1A1917"/>
+  <rect x="0" y="0" width="420" height="14" fill="#DF4E26"/>
+
+  <!-- 顶部栏 -->
+  <rect x="90" y="76" width="290" height="58" rx="29" fill="#DF4E26"/>
+  <text x="235" y="114" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#FFFFFF">01 / 槽点拆解</text>
+  <text x="1260" y="114" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#7A7267">NO HEADS-UP RESET</text>
+
+  <!-- 标题 -->
+  <text x="90" y="275" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="84" font-weight="800" fill="#1A1917">送福利没毛病</text>
+  <text x="90" y="382" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="84" font-weight="800" fill="#DF4E26">问题在于「零预告」</text>
+
+  <!-- 卡片 1：理想情况 -->
+  <rect x="102" y="458" width="1170" height="378" rx="24" fill="#DED5C5"/>
+  <rect x="90" y="446" width="1170" height="378" rx="24" fill="#FFFDF9" stroke="#1A1917" stroke-width="3"/>
+  <rect x="140" y="492" width="380" height="48" rx="24" fill="#EBF6F0"/>
+  <text x="330" y="525" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" fill="#1A8455">如果提前 24 小时通知</text>
+
+  <circle cx="164" cy="602" r="10" fill="#1A8455"/>
+  <text x="196" y="613" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" fill="#1A1917">手里剩 90% 额度的用户，昨晚就能放开跑大任务</text>
+
+  <circle cx="164" cy="682" r="10" fill="#1A8455"/>
+  <text x="196" y="693" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" fill="#1A1917">攒着没测的长上下文、批量重构，正好清一波库存</text>
+
+  <circle cx="164" cy="762" r="10" fill="#1A8455"/>
+  <text x="196" y="773" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" fill="#1A1917">今天全员满血复活，重度党和轻度党一起开心</text>
+
+  <!-- 卡片 2：现实情况 -->
+  <rect x="102" y="882" width="1170" height="422" rx="24" fill="#E8C8BC"/>
+  <rect x="90" y="870" width="1170" height="422" rx="24" fill="#FFFDF9" stroke="#DF4E26" stroke-width="3.5"/>
+  <!-- 右上留白区大号数字水印 -->
+  <text x="1212" y="988" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="112" font-weight="800" fill="#DF4E26" opacity="0.12">90%+</text>
+
+  <rect x="140" y="916" width="380" height="48" rx="24" fill="#FDEEE8"/>
+  <text x="330" y="949" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" font-weight="700" fill="#DF4E26">现实却是：直接静音重置</text>
+
+  <circle cx="164" cy="1028" r="10" fill="#DF4E26"/>
+  <text x="196" y="1039" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" font-weight="600" fill="#1A1917">平时怕撞 5 小时刷新和周上限，用得小心翼翼</text>
+
+  <circle cx="164" cy="1114" r="10" fill="#DF4E26"/>
+  <text x="196" y="1125" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" font-weight="600" fill="#1A1917">一觉醒来已用额度直接清零，旧余量不会顺延结转</text>
+
+  <circle cx="164" cy="1200" r="10" fill="#DF4E26"/>
+  <text x="196" y="1211" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="34" font-weight="600" fill="#1A1917">别人回血一整管，余量 90%+ 的仓鼠党只多了个零头</text>
+
+  <!-- 底部金句黑卡 -->
+  <rect x="90" y="1352" width="1170" height="248" rx="24" fill="#1A1917"/>
+  <text x="148" y="1444" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="40" font-weight="700" fill="#F6F1E7">开发者不是嫌送的额度多，</text>
+  <text x="148" y="1518" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="42" font-weight="800" fill="#FF845C">是怕「省着省着，额度直接作废」。</text>
+
+  <!-- 页脚 -->
+  <text x="90" y="1720" font-family="'PingFang SC','Hiragino Sans GB',sans-serif" font-size="26" fill="#7A7267">屿华AI · 零基础玩转科技工具</text>
+  <text x="1260" y="1720" text-anchor="end" font-family="'Menlo','SF Mono',monospace" font-size="26" font-weight="700" fill="#7A7267">02 / 04</text>
+</svg>
