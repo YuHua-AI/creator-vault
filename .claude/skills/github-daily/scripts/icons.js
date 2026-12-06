@@ -242,6 +242,65 @@ const ICONS = {
       <circle cx="43" cy="0" r="2.5" fill="#3EE8B0" stroke="none"/>
       <circle cx="0" cy="43" r="2.5" fill="#35D0FF" stroke="none"/>
       <circle cx="-43" cy="0" r="2.5" fill="#35D0FF" stroke="none"/></g>`,
+  // Orca：机器人浮在 IDE 面板上方 + 双工作区（Agent 进驻开发环境）
+  orca: `<g id="ic-orca" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-8" width="108" height="62" rx="10" fill="#12294D"/>
+      <line x1="-54" y1="8" x2="54" y2="8" stroke="#5B8CFF" opacity="0.8"/>
+      <rect x="-46" y="16" width="40" height="32" rx="4"/>
+      <rect x="6" y="16" width="40" height="32" rx="4"/>
+      <rect x="-22" y="-52" width="44" height="38" rx="9" fill="#12294D"/>
+      <circle cx="-11" cy="-33" r="4.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="11" cy="-33" r="4.5" fill="#3EE8B0" stroke="none"/>
+      <path d="M-8 -21 H8"/>
+      <line x1="0" y1="-14" x2="0" y2="-8"/></g>`,
+  // Strata：分层堆栈 + 中央芯片（消费级硬件上的推理引擎）
+  strata: `<g id="ic-strata" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-46" y="14" width="92" height="22" rx="5" fill="#12294D"/>
+      <rect x="-38" y="-10" width="76" height="22" rx="5" fill="#12294D"/>
+      <rect x="-30" y="-34" width="60" height="22" rx="5" fill="#12294D"/>
+      <rect x="-16" y="-56" width="32" height="20" rx="5" stroke="#3EE8B0"/>
+      <line x1="-8" y1="-56" x2="-8" y2="-34" stroke="#5B8CFF" opacity="0.7"/>
+      <line x1="8" y1="-56" x2="8" y2="-34" stroke="#5B8CFF" opacity="0.7"/>
+      <line x1="0" y1="36" x2="0" y2="46"/>
+      <circle cx="0" cy="-12" r="8" fill="#12294D" stroke="#3EE8B0"/>
+      <circle cx="0" cy="-12" r="2.5" fill="#3EE8B0" stroke="none"/></g>`,
+  // VoiceStudio：麦克风 + 环绕声波（本机语音棚）
+  voicestudio: `<g id="ic-voicestudio" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-14" y="-46" width="28" height="44" rx="14" fill="#12294D"/>
+      <path d="M-28 4 Q-28 26 0 26 Q28 26 28 4"/>
+      <line x1="0" y1="26" x2="0" y2="40"/>
+      <line x1="-14" y1="40" x2="14" y2="40"/>
+      <path d="M-44 -24 Q-52 0 -44 24" stroke="#3EE8B0"/>
+      <path d="M44 -24 Q52 0 44 24" stroke="#3EE8B0"/>
+      <circle cx="0" cy="-24" r="3.5" fill="#3EE8B0" stroke="none"/></g>`,
+  // ICM Architect：文件夹 + 树形层级（文件夹结构即 Agent 架构）
+  foldertree: `<g id="ic-foldertree" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-52 -38 H-20 L-10 -28 H52 V38 H-52 Z" fill="#12294D"/>
+      <line x1="-38" y1="-12" x2="-38" y2="24"/>
+      <line x1="-38" y1="0" x2="-14" y2="0"/>
+      <line x1="-38" y1="14" x2="-14" y2="14"/>
+      <circle cx="-14" cy="0" r="3" fill="#3EE8B0" stroke="none"/>
+      <circle cx="-14" cy="14" r="3" fill="#3EE8B0" stroke="none"/>
+      <circle cx="-38" cy="-12" r="3" fill="#35D0FF" stroke="none"/></g>`,
+  // TradingAgents：K 线 + 决策节点（多 Agent 金融研究框架）
+  trading: `<g id="ic-trading" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <line x1="-52" y1="24" x2="52" y2="24" stroke="#5B8CFF" opacity="0.7"/>
+      <line x1="-34" y1="-14" x2="-34" y2="16" stroke="#3EE8B0"/>
+      <rect x="-41" y="-6" width="14" height="18" fill="#12294D" stroke="#3EE8B0"/>
+      <line x1="-6" y1="-26" x2="-6" y2="8" stroke="#3EE8B0"/>
+      <rect x="-13" y="-18" width="14" height="20" fill="#12294D" stroke="#3EE8B0"/>
+      <line x1="22" y1="2" x2="22" y2="30" stroke="#3EE8B0"/>
+      <rect x="15" y="10" width="14" height="16" fill="#12294D" stroke="#3EE8B0"/>
+      <circle cx="38" cy="-30" r="4" fill="#3EE8B0" stroke="none"/>
+      <line x1="22" y1="-26" x2="34" y2="-29" stroke-dasharray="3 5" stroke="#5B8CFF"/></g>`,
+  // fframes：帧序列 + 播放三角（编程式视频渲染）
+  videoframe: `<g id="ic-videoframe" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-30" width="32" height="52" rx="5" stroke="#5B8CFF" opacity="0.55"/>
+      <rect x="-38" y="-38" width="32" height="52" rx="5" stroke="#5B8CFF" opacity="0.75"/>
+      <rect x="-22" y="-46" width="32" height="52" rx="5" fill="#12294D"/>
+      <path d="M-13 -32 L2 -20 L-13 -8 Z" fill="#3EE8B0" stroke="none"/>
+      <line x1="14" y1="-6" x2="30" y2="-6"/>
+      <line x1="14" y1="4" x2="24" y2="4"/></g>`,
 };
 
 module.exports = { ICONS };

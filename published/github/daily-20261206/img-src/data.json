@@ -1,0 +1,245 @@
+{
+  "day": "20261206",
+  "period": "2026.12.06",
+  "_source": {
+    "url": "https://git-homed.org/trending",
+    "updatedAt": "2026-12-06 10:57 UTC",
+    "window": "滚动 24 小时"
+  },
+  "subtitle": "今日涨星最快的 8 个开源项目",
+  "subtitleHighlight": "五个新面孔同日上榜，文件夹即架构空降榜首",
+  "cards": [
+    {
+      "file": "01-icm-architect",
+      "icon": "foldertree",
+      "no": 1,
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "lang": "Python",
+      "coverIntro": "文件夹即架构空降榜首",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "文件夹结构，就是 Agent 架构",
+      "total": "6,543",
+      "growth": "2,810",
+      "what": [
+        "ICM 方法论：编号文件夹管流程，层级管上下文",
+        "一个 Agent 读对文件，顶一个多 Agent 框架"
+      ],
+      "can": [
+        "把想法或烂摊子仓库重构成清晰工作区",
+        "每步收尾有检查，人能随时打开文件夹看状态"
+      ],
+      "who": [
+        "被多 Agent 编排代码绕晕的开发者",
+        "想让 Agent 流程可解释可回溯的团队"
+      ],
+      "tags": ["新面孔", "ICM 方法论", "arXiv 论文"],
+      "_research": {
+        "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+      }
+    },
+    {
+      "file": "02-skills",
+      "icon": "skillfile",
+      "no": 2,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "真工程师技能集升至第二",
+      "coverTags": ["技能集", "Skills"],
+      "pitch": "从我的 .agents 目录直接搬",
+      "total": "340,859",
+      "growth": "1,125",
+      "what": [
+        "一批真实工程里磨出来的技能",
+        "装进你自己的 Agent 目录就能用"
+      ],
+      "can": [
+        "按场景挑着装，不必整套吞下",
+        "写码、审查、发布各环节都有覆盖"
+      ],
+      "who": [
+        "想抄专业玩家配置的开发者",
+        "在搭自己技能库的 Agent 用户"
+      ],
+      "tags": ["技能集", "开箱即用", "大涨"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    },
+    {
+      "file": "03-openui",
+      "icon": "uiwin",
+      "no": 3,
+      "owner": "thesysdev",
+      "repo": "openui",
+      "lang": "TypeScript",
+      "coverIntro": "生成式 UI 标准杀入第三",
+      "coverTags": ["UI 标准", "生成式"],
+      "pitch": "生成式 UI 的开放标准",
+      "total": "18,665",
+      "growth": "964",
+      "what": [
+        "把界面从写死变成按数据生成",
+        "开放标准，不绑定单一厂商"
+      ],
+      "can": [
+        "Agent 产出界面有统一格式可依",
+        "换模型换框架，界面资产不推倒重来"
+      ],
+      "who": [
+        "做 Agent 界面的前端开发者",
+        "想跟生成式 UI 趋势的团队"
+      ],
+      "tags": ["新面孔", "开放标准", "生成式 UI"],
+      "_research": {
+        "desc": "The Open Standard for Generative UI"
+      }
+    },
+    {
+      "file": "04-strata",
+      "icon": "strata",
+      "no": 4,
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "lang": "C++",
+      "coverIntro": "本地推理引擎退到第四",
+      "coverTags": ["推理", "本地部署"],
+      "pitch": "大模型塞进你的消费级硬件",
+      "total": "52,523",
+      "growth": "804",
+      "what": [
+        "Windows、Linux、Mac 一键安装就跑",
+        "Intel、AMD、Nvidia、Apple 全硬件支持"
+      ],
+      "can": [
+        "聊天、写码、看图，自己的电脑全包",
+        "不挑显卡，没有 N 卡也能上大模型"
+      ],
+      "who": [
+        "想在旧电脑上跑大模型的人",
+        "不想为推理再买设备的团队"
+      ],
+      "tags": ["连榜", "全硬件", "一键安装"],
+      "_research": {
+        "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+      }
+    },
+    {
+      "file": "05-voicestudio",
+      "icon": "voicestudio",
+      "no": 5,
+      "owner": "debpalash",
+      "repo": "VoiceStudio",
+      "lang": "Python",
+      "coverIntro": "本机语音棚守住第五",
+      "coverTags": ["语音", "本地部署"],
+      "pitch": "开源版 ElevenLabs，全在你电脑里",
+      "total": "123,762",
+      "growth": "756",
+      "what": [
+        "克隆、配音、转写、有声书，全本地",
+        "646 种语言，视频配音一条龙"
+      ],
+      "can": [
+        "笔记本、台式机、手机平板都能装",
+        "语音数据不出网，隐私可控"
+      ],
+      "who": [
+        "要做多语言配音的创作者",
+        "语音数据不想上云的团队"
+      ],
+      "tags": ["连榜", "646 种语言", "全本地"],
+      "_research": {
+        "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+      }
+    },
+    {
+      "file": "06-tradingagents",
+      "icon": "trading",
+      "no": 6,
+      "owner": "TauricResearch",
+      "repo": "TradingAgents",
+      "lang": "TypeScript",
+      "coverIntro": "多 Agent 金融框架上榜",
+      "coverTags": ["金融", "多 Agent"],
+      "pitch": "让一群 Agent 开一场投研会",
+      "total": "125,521",
+      "growth": "641",
+      "what": [
+        "多 Agent 金融交易框架，arXiv 论文打底",
+        "研究员、分析师、风控各司其职辩起来"
+      ],
+      "can": [
+        "多角色协作产出分析报告",
+        "Apache-2.0 开源，自己搭一套"
+      ],
+      "who": [
+        "做量化与投研的开发者",
+        "研究多 Agent 协作机制的人"
+      ],
+      "tags": ["新面孔", "学术出品", "Apache-2.0"],
+      "_research": {
+        "desc": "TradingAgents: Towards Agentic Finance Research"
+      }
+    },
+    {
+      "file": "07-ui-ux-pro-max-skill",
+      "icon": "craft",
+      "no": 7,
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "lang": "Python",
+      "coverIntro": "UI/UX 规则库进前八",
+      "coverTags": ["设计", "Skills"],
+      "pitch": "194 条规则，治好 Agent 的审美",
+      "total": "159,659",
+      "growth": "558",
+      "what": [
+        "194 条 UI/UX 推理规则，随取随用",
+        "80 种界面风格可搜索可组合"
+      ],
+      "can": [
+        "跨平台输出专业级界面设计",
+        "给 Agent 补上设计师的知识库"
+      ],
+      "who": [
+        "嫌 AI 出的界面业余的开发者",
+        "要快速产出专业原型的独立开发者"
+      ],
+      "tags": ["新面孔", "194 条规则", "80 种风格"],
+      "_research": {
+        "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+      }
+    },
+    {
+      "file": "08-fframes",
+      "icon": "videoframe",
+      "no": 8,
+      "owner": "dmtrKovalenko",
+      "repo": "fframes",
+      "lang": "Rust",
+      "coverIntro": "代码渲染视频框架收尾",
+      "coverTags": ["视频", "Rust"],
+      "pitch": "用代码剪视频，快到飞起",
+      "total": "5,937",
+      "growth": "512",
+      "what": [
+        "Rust 写的编程式视频渲染框架",
+        "官方标称比 remotion 快 30 倍以上"
+      ],
+      "can": [
+        "每帧是一棵 SVG 树，代码即画面",
+        "实时预览，配 Agent 技能快速迭代"
+      ],
+      "who": [
+        "用代码批量产出视频的开发者",
+        "想给产品做自动视频化的团队"
+      ],
+      "tags": ["新面孔", "Rust", "实时预览"],
+      "_research": {
+        "desc": "programmatic video rendering framework that is actually fast"
+      }
+    }
+  ]
+}
