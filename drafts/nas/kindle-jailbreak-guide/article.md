@@ -1,7 +1,7 @@
 ---
 title: 吃灰 Kindle 复活指南（一）：选型、越狱到装齐核心插件完整实操
 date: 2026-12-07
-status: draft
+status: review
 collection: NAS
 tags: [Kindle, 越狱, LanguageBreak, KOReader, linkss]
 platform: [公众号, CSDN, 知乎]
