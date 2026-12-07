@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2848 1600" width="2848" height="1600">
+  <defs>
+    <pattern id="paper-dots" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="24" cy="24" r="1.5" fill="#D5CFC2" opacity="0.7"/>
+    </pattern>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="14" dy="18" stdDeviation="16" flood-color="#1C1C1A" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .sans { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: 'Consolas', 'SF Mono', 'JetBrains Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- E-Ink warm paper canvas -->
+  <rect width="2848" height="1600" fill="#F5F2EB"/>
+  <rect width="2848" height="1600" fill="url(#paper-dots)"/>
+
+  <!-- Editorial outer hairline frame -->
+  <rect x="64" y="64" width="2720" height="1472" rx="18" fill="none" stroke="#DDD7CA" stroke-width="2"/>
+
+  <!-- Subtle corner registration marks -->
+  <path d="M96 112 V96 H112 M2752 112 V96 H2736 M96 1488 V1504 H112 M2752 1488 V1504 H2736" fill="none" stroke="#B8B2A4" stroke-width="2.5"/>
+
+  <!-- LEFT GRAPHIC AREA -->
+  <!-- Desk surface hairline -->
+  <line x1="160" y1="1210" x2="1280" y2="1210" stroke="#C9C3B6" stroke-width="3" stroke-linecap="round"/>
+  <line x1="260" y1="1226" x2="1180" y2="1226" stroke="#E0DBD0" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Connector curves from Kindle to floating feature cards -->
+  <path d="M400 540 C310 540, 290 480, 290 450" fill="none" stroke="#C85A32" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="400" cy="540" r="7" fill="#F5F2EB" stroke="#C85A32" stroke-width="3"/>
+  <circle cx="290" cy="450" r="6" fill="#C85A32"/>
+
+  <path d="M980 860 C1050 860, 1080 910, 1080 960" fill="none" stroke="#2F6F5E" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="980" cy="860" r="7" fill="#F5F2EB" stroke="#2F6F5E" stroke-width="3"/>
+  <circle cx="1080" cy="960" r="6" fill="#2F6F5E"/>
+
+  <!-- Kindle Device Body -->
+  <g filter="url(#soft-shadow)">
+    <rect x="400" y="250" width="580" height="860" rx="40" fill="#232320" stroke="#141412" stroke-width="4"/>
+    <!-- Inner screen bevel -->
+    <rect x="448" y="302" width="484" height="656" rx="10" fill="#F2EFE7" stroke="#3D3C38" stroke-width="3"/>
+  </g>
+
+  <!-- Kindle brand mark on bottom bezel -->
+  <text x="690" y="1046" text-anchor="middle" class="sans" font-size="34" font-weight="600" fill="#7D7A72" letter-spacing="6">kindle</text>
+
+  <!-- Kindle E-Ink Screen Content -->
+  <!-- Status bar -->
+  <text x="476" y="346" class="mono" font-size="22" font-weight="700" fill="#57554F">E-INK · 5.16.2.1.1</text>
+  <!-- Battery icon -->
+  <rect x="852" y="328" width="44" height="22" rx="4" fill="none" stroke="#57554F" stroke-width="2.5"/>
+  <rect x="896" y="334" width="6" height="10" rx="1" fill="#57554F"/>
+  <rect x="857" y="333" width="30" height="12" rx="2" fill="#2F6F5E"/>
+  <line x1="472" y1="368" x2="908" y2="368" stroke="#D5CFC2" stroke-width="2"/>
+
+  <!-- Screen Main Header -->
+  <rect x="476" y="398" width="164" height="36" rx="6" fill="#F8EAE4" stroke="#C85A32" stroke-width="1.5"/>
+  <text x="558" y="423" text-anchor="middle" class="mono" font-size="20" font-weight="700" fill="#C85A32">UNLOCKED</text>
+  <text x="476" y="492" class="sans" font-size="42" font-weight="800" fill="#1C1C1A">越狱底座就绪</text>
+  <text x="476" y="534" class="mono" font-size="22" fill="#6E6B63">armel · offline · hotfix ok</text>
+
+  <!-- Screen Checklist Cards -->
+  <rect x="476" y="572" width="428" height="84" rx="12" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2"/>
+  <circle cx="512" cy="614" r="10" fill="#C85A32"/>
+  <text x="540" y="610" class="mono" font-size="26" font-weight="700" fill="#1C1C1A">LanguageBreak</text>
+  <text x="540" y="638" class="sans" font-size="20" fill="#6E6B63">离线越狱 + Hotfix 固化</text>
+
+  <rect x="476" y="676" width="428" height="84" rx="12" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2"/>
+  <circle cx="512" cy="718" r="10" fill="#2F6F5E"/>
+  <text x="540" y="714" class="mono" font-size="26" font-weight="700" fill="#1C1C1A">KOReader</text>
+  <text x="540" y="742" class="sans" font-size="20" fill="#6E6B63">EPUB / PDF 重排 · Wi-Fi 传书</text>
+
+  <rect x="476" y="780" width="428" height="84" rx="12" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2"/>
+  <circle cx="512" cy="822" r="10" fill="#1C1C1A"/>
+  <text x="540" y="818" class="mono" font-size="26" font-weight="700" fill="#1C1C1A">linkss + ScreenSaver</text>
+  <text x="540" y="846" class="sans" font-size="20" fill="#6E6B63">600×800 自定义看板屏保</text>
+
+  <!-- Screen footer -->
+  <line x1="472" y1="900" x2="908" y2="900" stroke="#D5CFC2" stroke-width="2"/>
+  <text x="476" y="936" class="mono" font-size="20" fill="#8C887E">;log mrpi</text>
+  <text x="904" y="936" text-anchor="end" class="mono" font-size="20" fill="#2F6F5E">KUAL READY</text>
+
+  <!-- Floating Card 1: Top-Left -->
+  <g filter="url(#soft-shadow)">
+    <rect x="150" y="330" width="280" height="120" rx="16" fill="#FBF9F5" stroke="#C85A32" stroke-width="2.5"/>
+    <text x="182" y="382" class="mono" font-size="26" font-weight="700" fill="#C85A32">EPUB / PDF</text>
+    <text x="182" y="422" class="sans" font-size="24" font-weight="600" fill="#1C1C1A">全格式切边重排</text>
+  </g>
+
+  <!-- Floating Card 2: Bottom-Right -->
+  <g filter="url(#soft-shadow)">
+    <rect x="910" y="960" width="340" height="128" rx="16" fill="#FBF9F5" stroke="#2F6F5E" stroke-width="2.5"/>
+    <text x="942" y="1012" class="sans" font-size="28" font-weight="700" fill="#2F6F5E">桌面墨水屏看板</text>
+    <text x="942" y="1054" class="mono" font-size="22" fill="#57554F">Wi-Fi 定时拉取 PNG</text>
+  </g>
+
+  <!-- RIGHT TEXT AREA -->
+  <!-- Top series pill -->
+  <rect x="1420" y="270" width="440" height="68" rx="34" fill="#F8EAE4" stroke="#C85A32" stroke-width="2"/>
+  <text x="1640" y="315" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#C85A32" letter-spacing="6">数字岛屿 · 硬件篇</text>
+
+  <!-- Main English Keyword -->
+  <text x="1414" y="520" class="sans" font-size="184" font-weight="800" fill="#1C1C1A" letter-spacing="-4">Kindle</text>
+
+  <!-- Terracotta Editorial Accent Rule -->
+  <rect x="1420" y="566" width="148" height="10" rx="5" fill="#C85A32"/>
+  <rect x="1584" y="566" width="42" height="10" rx="5" fill="#2F6F5E"/>
+
+  <!-- Chinese Subtitle -->
+  <text x="1420" y="716" class="sans" font-size="98" font-weight="800" fill="#1C1C1A" letter-spacing="2">吃灰老机复活指南</text>
+
+  <!-- Value Proposition Line -->
+  <text x="1420" y="836" class="sans" font-size="42" font-weight="500" fill="#57554F">
+    离线越狱 · <tspan fill="#C85A32" font-weight="700">全格式阅读</tspan> · <tspan fill="#2F6F5E" font-weight="700">屏保看板底座</tspan>
+  </text>
+
+  <!-- Three Horizontal Pills -->
+  <rect x="1420" y="924" width="340" height="72" rx="36" fill="#FBF9F5" stroke="#1C1C1A" stroke-width="2.5"/>
+  <text x="1590" y="971" text-anchor="middle" class="mono" font-size="30" font-weight="700" fill="#1C1C1A">LanguageBreak</text>
+
+  <rect x="1792" y="924" width="260" height="72" rx="36" fill="#FBF9F5" stroke="#1C1C1A" stroke-width="2.5"/>
+  <text x="1922" y="971" text-anchor="middle" class="mono" font-size="30" font-weight="700" fill="#1C1C1A">KOReader</text>
+
+  <rect x="2084" y="924" width="200" height="72" rx="36" fill="#FBF9F5" stroke="#1C1C1A" stroke-width="2.5"/>
+  <text x="2184" y="971" text-anchor="middle" class="mono" font-size="30" font-weight="700" fill="#1C1C1A">linkss</text>
+
+  <!-- Subtle metadata note -->
+  <text x="1420" y="1080" class="sans" font-size="28" fill="#8C887E">Kindle 8 咪咕版（5.16.2.1.1）完整实操与 6 坑记录</text>
+
+  <!-- Bottom-right Signature -->
+  <line x1="1420" y1="1380" x2="2660" y2="1380" stroke="#DDD7CA" stroke-width="2"/>
+  <text x="1420" y="1434" class="mono" font-size="24" fill="#8C887E" letter-spacing="2">SERIES 01 · JAILBREAK &amp; PLUGINS</text>
+  <text x="2660" y="1434" text-anchor="end" class="sans" font-size="28" font-weight="600" fill="#57554F" letter-spacing="3">屿华AI · YuHua-AIPlay</text>
+</svg>

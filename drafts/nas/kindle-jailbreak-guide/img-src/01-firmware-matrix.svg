@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+  <defs>
+    <pattern id="paper-dots" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="22" cy="22" r="1.4" fill="#D5CFC2" opacity="0.7"/>
+    </pattern>
+    <filter id="card-shadow" x="-5%" y="-5%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1C1C1A" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      .sans { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: 'Consolas', 'SF Mono', 'JetBrains Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1350" fill="#F5F2EB"/>
+  <rect width="2400" height="1350" fill="url(#paper-dots)"/>
+  <rect x="48" y="48" width="2304" height="1254" rx="16" fill="none" stroke="#DDD7CA" stroke-width="2"/>
+
+  <!-- Top Pill -->
+  <rect x="890" y="88" width="620" height="64" rx="32" fill="#F8EAE4" stroke="#C85A32" stroke-width="2"/>
+  <text x="1200" y="131" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#C85A32" letter-spacing="5">MATRIX · 固件越狱分界</text>
+  <text x="1200" y="212" text-anchor="middle" class="sans" font-size="32" fill="#57554F">能不能越狱主要看固件版本，而非只看机型</text>
+
+  <!-- Card 1: <= 5.16.2.1.1 (Highlighted) -->
+  <g filter="url(#card-shadow)">
+    <rect x="140" y="276" width="650" height="690" rx="22" fill="#FBF9F5" stroke="#C85A32" stroke-width="3.5"/>
+    <path d="M140 298 Q140 276 162 276 H768 Q790 276 790 298 V344 H140 Z" fill="#C85A32"/>
+    <text x="465" y="321" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#FBF9F5" letter-spacing="3">推荐 · 全程离线免账号</text>
+  </g>
+  <text x="188" y="424" class="mono" font-size="44" font-weight="700" fill="#C85A32">&lt;= 5.16.2.1.1</text>
+  <text x="188" y="502" class="sans" font-size="50" font-weight="800" fill="#1C1C1A">LanguageBreak</text>
+  <rect x="188" y="534" width="470" height="52" rx="10" fill="#F8EAE4"/>
+  <text x="210" y="569" class="mono" font-size="26" font-weight="700" fill="#C85A32">软浮点 armel → kindlepw2</text>
+  <line x1="188" y1="622" x2="742" y2="622" stroke="#E0DBD0" stroke-width="2"/>
+  <text x="188" y="676" class="sans" font-size="26" font-weight="700" fill="#8C887E">常见停更 / 覆盖机型</text>
+  <text x="188" y="724" class="sans" font-size="30" font-weight="600" fill="#1C1C1A">Kindle 7 / 8（含咪咕版）</text>
+  <text x="188" y="768" class="sans" font-size="30" font-weight="600" fill="#1C1C1A">KPW 2 / 3（均停更在此版）</text>
+  <line x1="188" y1="812" x2="742" y2="812" stroke="#E0DBD0" stroke-width="2"/>
+  <text x="188" y="864" class="sans" font-size="27" fill="#57554F">演示模式与语言漏洞触发</text>
+  <text x="188" y="908" class="sans" font-size="27" fill="#57554F">不怕联网升级，最适合国行与咪咕版</text>
+
+  <!-- Watershed Dashed Line between Card 1 and Card 2 -->
+  <line x1="835" y1="264" x2="835" y2="980" stroke="#C85A32" stroke-width="3" stroke-dasharray="10 10"/>
+  <rect x="794" y="582" width="82" height="128" rx="12" fill="#F5F2EB" stroke="#C85A32" stroke-width="2"/>
+  <text x="835" y="624" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#C85A32">架构</text>
+  <text x="835" y="656" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#C85A32">分水</text>
+  <text x="835" y="688" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#C85A32">岭</text>
+
+  <!-- Card 2: 5.16.3 ~ 5.18.0 -->
+  <g filter="url(#card-shadow)">
+    <rect x="880" y="276" width="640" height="690" rx="22" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2.5"/>
+    <path d="M880 298 Q880 276 902 276 H1498 Q1520 276 1520 298 V344 H880 Z" fill="#2F6F5E"/>
+    <text x="1200" y="321" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#FBF9F5" letter-spacing="3">中新版固件方案</text>
+  </g>
+  <text x="928" y="424" class="mono" font-size="44" font-weight="700" fill="#2F6F5E">5.16.3 ~ 5.18.0</text>
+  <text x="928" y="502" class="sans" font-size="50" font-weight="800" fill="#1C1C1A">WinterBreak</text>
+  <rect x="928" y="534" width="460" height="52" rx="10" fill="#E6F1ED"/>
+  <text x="950" y="569" class="mono" font-size="26" font-weight="700" fill="#2F6F5E">硬浮点 armhf → kindlehf</text>
+  <line x1="928" y1="622" x2="1472" y2="622" stroke="#E0DBD0" stroke-width="2"/>
+  <text x="928" y="676" class="sans" font-size="26" font-weight="700" fill="#8C887E">常见覆盖机型</text>
+  <text x="928" y="724" class="sans" font-size="30" font-weight="600" fill="#1C1C1A">KPW 4 / 5 · Kindle 10 / 11</text>
+  <text x="928" y="768" class="sans" font-size="30" font-weight="600" fill="#1C1C1A">Oasis 2 / 3 · Scribe</text>
+  <line x1="928" y1="812" x2="1472" y2="812" stroke="#E0DBD0" stroke-width="2"/>
+  <text x="928" y="864" class="sans" font-size="27" fill="#57554F">基于 Mesquito / 浏览器漏洞</text>
+  <text x="928" y="908" class="sans" font-size="27" fill="#57554F">通常要求设备处于已注册状态</text>
+
+  <!-- Card 3: 5.18.1 ~ 5.18.5 & >= 5.18.6 -->
+  <g filter="url(#card-shadow)">
+    <rect x="1610" y="276" width="650" height="690" rx="22" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2.5"/>
+    <path d="M1610 298 Q1610 276 1632 276 H2238 Q2260 276 2260 298 V344 H1610 Z" fill="#57554F"/>
+    <text x="1935" y="321" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#FBF9F5" letter-spacing="3">较新推送固件</text>
+  </g>
+  <text x="1658" y="424" class="mono" font-size="44" font-weight="700" fill="#1C1C1A">5.18.1 ~ 5.18.5</text>
+  <text x="1658" y="502" class="sans" font-size="50" font-weight="800" fill="#1C1C1A">AdBreak</text>
+  <rect x="1658" y="534" width="460" height="52" rx="10" fill="#ECE8DE"/>
+  <text x="1680" y="569" class="mono" font-size="26" font-weight="700" fill="#57554F">硬浮点 armhf → kindlehf</text>
+  <line x1="1658" y1="622" x2="2212" y2="622" stroke="#E0DBD0" stroke-width="2"/>
+  <text x="1658" y="676" class="sans" font-size="26" font-weight="700" fill="#8C887E">适用条件与更高版本</text>
+  <text x="1658" y="724" class="sans" font-size="30" font-weight="600" fill="#1C1C1A">需带锁屏广告版本触发</text>
+  <text x="1658" y="768" class="mono" font-size="26" font-weight="600" fill="#57554F">&gt;= 5.18.6 查 kindlemodding.org</text>
+  <line x1="1658" y1="812" x2="2212" y2="812" stroke="#E0DBD0" stroke-width="2"/>
+  <text x="1658" y="864" class="sans" font-size="27" fill="#57554F">利用锁屏广告渲染漏洞</text>
+  <text x="1658" y="908" class="sans" font-size="27" fill="#57554F">新机型按序列号前缀匹配最新方案</text>
+
+  <!-- Bottom Punchline -->
+  <line x1="360" y1="1064" x2="2040" y2="1064" stroke="#DDD7CA" stroke-width="2"/>
+  <text x="1200" y="1164" text-anchor="middle" class="sans" font-size="50" font-weight="800" fill="#1C1C1A">
+    看固件不盲看机型，<tspan fill="#C85A32">5.16.2.1.1 是软硬浮点分水岭</tspan>
+  </text>
+</svg>

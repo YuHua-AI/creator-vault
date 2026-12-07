@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+  <defs>
+    <pattern id="paper-dots" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="22" cy="22" r="1.4" fill="#D5CFC2" opacity="0.7"/>
+    </pattern>
+    <filter id="card-shadow" x="-5%" y="-5%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1C1C1A" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      .sans { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: 'Consolas', 'SF Mono', 'JetBrains Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1350" fill="#F5F2EB"/>
+  <rect width="2400" height="1350" fill="url(#paper-dots)"/>
+  <rect x="48" y="48" width="2304" height="1254" rx="16" fill="none" stroke="#DDD7CA" stroke-width="2"/>
+
+  <!-- Top Pill -->
+  <rect x="890" y="88" width="620" height="64" rx="32" fill="#F8E8E8" stroke="#B83B3B" stroke-width="2"/>
+  <text x="1200" y="131" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#B83B3B" letter-spacing="5">PITFALLS · 实操避坑清单</text>
+  <text x="1200" y="212" text-anchor="middle" class="sans" font-size="32" fill="#57554F">6 个真实踩坑记录，归类为三组高频雷区</text>
+
+  <!-- Pitfall Group 1 -->
+  <g filter="url(#card-shadow)">
+    <rect x="140" y="276" width="660" height="700" rx="22" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2.5"/>
+    <rect x="184" y="316" width="108" height="10" rx="5" fill="#B83B3B"/>
+  </g>
+  <text x="184" y="378" class="mono" font-size="24" font-weight="700" fill="#B83B3B">GROUP 01</text>
+  <text x="184" y="438" class="sans" font-size="44" font-weight="800" fill="#1C1C1A">触控与界面入口</text>
+  <line x1="184" y1="472" x2="756" y2="472" stroke="#E0DBD0" stroke-width="2"/>
+
+  <!-- Pit 1 -->
+  <text x="184" y="528" class="sans" font-size="30" font-weight="700" fill="#B83B3B">坑 1 · 看书界面找不到搜索栏</text>
+  <text x="184" y="574" class="sans" font-size="26" fill="#57554F">顶边下滑只会弹快捷设置菜单。</text>
+  <text x="184" y="616" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">解法：轻点顶部偏下 1～2 cm（勿滑）</text>
+  <text x="184" y="656" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">唤出工具栏，再点左上角返回图书馆。</text>
+
+  <line x1="184" y1="704" x2="756" y2="704" stroke="#ECE8DE" stroke-width="2"/>
+
+  <!-- Pit 2 -->
+  <text x="184" y="758" class="sans" font-size="30" font-weight="700" fill="#B83B3B">坑 2 · 演示隐藏手势反复无效</text>
+  <text x="184" y="804" class="sans" font-size="26" fill="#57554F">红外屏两指靠太近会被误判单指。</text>
+  <text x="184" y="846" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">解法：食指中指分开 1.5 cm 轻点右下角</text>
+  <text x="184" y="886" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">迅速抬起，紧接着从右向左大幅滑动。</text>
+
+  <!-- Pitfall Group 2 -->
+  <g filter="url(#card-shadow)">
+    <rect x="870" y="276" width="660" height="700" rx="22" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2.5"/>
+    <rect x="914" y="316" width="108" height="10" rx="5" fill="#B83B3B"/>
+  </g>
+  <text x="914" y="378" class="mono" font-size="24" font-weight="700" fill="#B83B3B">GROUP 02</text>
+  <text x="914" y="438" class="sans" font-size="44" font-weight="800" fill="#1C1C1A">USB 挂载与插线时机</text>
+  <line x1="914" y1="472" x2="1486" y2="472" stroke="#E0DBD0" stroke-width="2"/>
+
+  <!-- Pit 3 -->
+  <text x="914" y="528" class="sans" font-size="30" font-weight="700" fill="#B83B3B">坑 3 · 销售后二次插线窗口极窄</text>
+  <text x="914" y="574" class="sans" font-size="26" fill="#57554F">「按电源键启动」画面仅停留数秒。</text>
+  <text x="914" y="616" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">解法：提前手握数据线，画面一变秒插；</text>
+  <text x="914" y="656" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">错过不会变砖，重走 ;enter_demo 即可。</text>
+
+  <line x1="914" y1="704" x2="1486" y2="704" stroke="#ECE8DE" stroke-width="2"/>
+
+  <!-- Pit 4 -->
+  <text x="914" y="758" class="sans" font-size="30" font-weight="700" fill="#B83B3B">坑 4 · KOReader 中认不到 U 盘</text>
+  <text x="914" y="804" class="sans" font-size="26" fill="#57554F">盘符显示 0 字节打不开，多因未退插件。</text>
+  <text x="914" y="846" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">解法：在 KOReader 弹窗启 USB 存储，</text>
+  <text x="914" y="886" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">或退回 Kindle 原生主页后再插拔。</text>
+
+  <!-- Pitfall Group 3 -->
+  <g filter="url(#card-shadow)">
+    <rect x="1600" y="276" width="660" height="700" rx="22" fill="#FBF9F5" stroke="#D5CFC2" stroke-width="2.5"/>
+    <rect x="1644" y="316" width="108" height="10" rx="5" fill="#B83B3B"/>
+  </g>
+  <text x="1644" y="378" class="mono" font-size="24" font-weight="700" fill="#B83B3B">GROUP 03</text>
+  <text x="1644" y="438" class="sans" font-size="44" font-weight="800" fill="#1C1C1A">架构包、换行与语言</text>
+  <line x1="1644" y1="472" x2="2216" y2="472" stroke="#E0DBD0" stroke-width="2"/>
+
+  <!-- Pit 5 -->
+  <text x="1644" y="528" class="sans" font-size="30" font-weight="700" fill="#B83B3B">坑 5 · 架构包与 config.sh 换行</text>
+  <text x="1644" y="574" class="sans" font-size="26" fill="#57554F">记事本 CRLF 换行或 Google 域名会失效。</text>
+  <text x="1644" y="616" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">解法：选 kindlepw2 + coplate；VS Code</text>
+  <text x="1644" y="656" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">以 LF 保存并改 TEST_DOMAIN 为百度。</text>
+
+  <line x1="1644" y1="704" x2="2216" y2="704" stroke="#ECE8DE" stroke-width="2"/>
+
+  <!-- Pit 6 -->
+  <text x="1644" y="758" class="sans" font-size="30" font-weight="700" fill="#B83B3B">坑 6 · 刷完后界面变成英文</text>
+  <text x="1644" y="804" class="sans" font-size="26" fill="#57554F">原生系统与 KOReader 语言独立设置。</text>
+  <text x="1644" y="846" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">解法：原生 All Settings → Language；</text>
+  <text x="1644" y="886" class="sans" font-size="26" font-weight="600" fill="#1C1C1A">KOReader 顶部齿轮菜单切简体中文。</text>
+
+  <!-- Bottom Punchline -->
+  <line x1="360" y1="1064" x2="2040" y2="1064" stroke="#DDD7CA" stroke-width="2"/>
+  <text x="1200" y="1164" text-anchor="middle" class="sans" font-size="50" font-weight="800" fill="#1C1C1A">
+    提前避开这三类高频雷区，<tspan fill="#B83B3B">一遍跑通不返工</tspan>
+  </text>
+</svg>
