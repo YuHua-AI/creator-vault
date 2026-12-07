@@ -1,0 +1,245 @@
+{
+  "week": "20261206",
+  "period": "2026.11.29 – 2026.12.06",
+  "_source": {
+    "url": "https://git-homed.org/weekly",
+    "updatedAt": "2026-12-06 10:57 UTC",
+    "window": "滚动 7 天"
+  },
+  "subtitle": "本周涨星最快的 8 个开源项目",
+  "subtitleHighlight": "8 席全部围着 Agent 转",
+  "cards": [
+    {
+      "file": "01-orca",
+      "icon": "orca",
+      "no": 1,
+      "owner": "stablyai",
+      "repo": "orca",
+      "lang": "TypeScript",
+      "coverIntro": "新王空降：周涨 1.4 万星",
+      "coverTags": ["Agent IDE", "新面孔"],
+      "pitch": "把 Bot 装进你的 Agent IDE",
+      "total": "159,159",
+      "growth": "14,537",
+      "what": [
+        "在 Slack、Linear、GitHub 里派活给 Bot",
+        "跑在你自己的 Claude Code 或 Codex 上"
+      ],
+      "can": [
+        "协调者带多个 worker 并行开工作区",
+        "手机上也能派活，进度一个 tab 可看"
+      ],
+      "who": [
+        "想把 Agent 塞进工作流的开发团队",
+        "在手机上也要盯 Agent 干活的人"
+      ],
+      "tags": ["Bot 舰队", "自带订阅", "MIT"],
+      "_research": {
+        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      }
+    },
+    {
+      "file": "02-claude-bughunter",
+      "icon": "bughunt",
+      "no": 2,
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "lang": "Python",
+      "coverIntro": "红队老榜主让位居次",
+      "coverTags": ["安全", "Skills"],
+      "pitch": "把 Claude 调成红队研究员",
+      "total": "35,680",
+      "growth": "8,163",
+      "what": [
+        "85 个技能 + 16 个斜杠命令的红队工具箱",
+        "打法从 681 份已披露报告提炼而来"
+      ],
+      "can": [
+        "按漏洞类自动带出检测思路与绕过表",
+        "M365、Okta、vCenter 等企业链全覆盖"
+      ],
+      "who": [
+        "授权范围内的红队与安全工程师",
+        "想按实战案例学 Web 安全的开发者"
+      ],
+      "tags": ["上期榜主", "红队技能", "24 类漏洞"],
+      "_research": {
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes"
+      }
+    },
+    {
+      "file": "03-skills",
+      "icon": "skillfile",
+      "no": 3,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "真工程师技能集坐稳第三",
+      "coverTags": ["技能集", "Skills"],
+      "pitch": "小而能改的工程师技能集",
+      "total": "340,859",
+      "growth": "5,937",
+      "what": [
+        "一批真实工程里磨出来的技能",
+        "装进你自己的 Agent 目录就能用"
+      ],
+      "can": [
+        "按场景挑着装，不必整套吞下",
+        "写码、审查、发布各环节都有覆盖"
+      ],
+      "who": [
+        "想抄专业玩家配置的开发者",
+        "在搭自己技能库的 Agent 用户"
+      ],
+      "tags": ["工程师技能", "可组合", "多模型"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    },
+    {
+      "file": "04-superpowers",
+      "icon": "flow",
+      "no": 4,
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "coverIntro": "方法论老将稳守第四",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "让 Agent 先想清楚再写码",
+      "total": "333,555",
+      "growth": "5,922",
+      "what": [
+        "一套可组合的软件开发方法论技能集",
+        "Claude Code 官方插件市场一键装"
+      ],
+      "can": [
+        "先问清需求，再出规格与实施计划",
+        "拆给子代理照计划干，自主跑数小时"
+      ],
+      "who": [
+        "想让 Agent 按工程流程交付的团队",
+        "用任意 CLI 的独立开发者"
+      ],
+      "tags": ["开发方法论", "TDD", "子代理"],
+      "_research": {
+        "desc": "An agentic skills framework & software development methodology that works."
+      }
+    },
+    {
+      "file": "05-firecrawl",
+      "icon": "scraper",
+      "no": 5,
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "lang": "TypeScript",
+      "coverIntro": "网页知识基建第五",
+      "coverTags": ["爬虫", "MCP"],
+      "pitch": "把网页变成 Agent 能吃的 Markdown",
+      "total": "217,384",
+      "growth": "5,254",
+      "what": [
+        "搜索、读页、操作网页一条龙",
+        "Alexandria 库接财报论文一手数据"
+      ],
+      "can": [
+        "本地二进制就跑，不要数据库容器",
+        "自托管全套服务，一个 key 通吃"
+      ],
+      "who": [
+        "给 Agent 喂网页资料的开发者",
+        "要批量抓站建知识库的团队"
+      ],
+      "tags": ["MCP", "自托管", "Alexandria"],
+      "_research": {
+        "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+      }
+    },
+    {
+      "file": "06-hallmark",
+      "icon": "uiwin",
+      "no": 6,
+      "owner": "Nutlope",
+      "repo": "hallmark",
+      "lang": "CSS",
+      "coverIntro": "反 AI 味设计进第六",
+      "coverTags": ["设计", "Skills"],
+      "pitch": "拒绝看起来像 AI 做的",
+      "total": "67,520",
+      "growth": "4,963",
+      "what": [
+        "50 套材质主题，页面围绕访客目标搭建",
+        "专治标题 eyebrow、彩色单词这类破绽"
+      ],
+      "can": [
+        "浏览器里真实 lint，机器味无处可藏",
+        "redesign 翻新页面，audit 只查不改"
+      ],
+      "who": [
+        "页面总被一眼看穿是 AI 做的开发者",
+        "要交付高级感页面的独立开发者"
+      ],
+      "tags": ["50 套主题", "去 AI 味", "v2"],
+      "_research": {
+        "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+      }
+    },
+    {
+      "file": "07-ponytail",
+      "icon": "mincode",
+      "no": 7,
+      "owner": "DietrichGebert",
+      "repo": "ponytail",
+      "lang": "JavaScript",
+      "coverIntro": "省代码老哥排第七",
+      "coverTags": ["省代码", "Skills"],
+      "pitch": "代码砍一半，测试反而更多",
+      "total": "205,641",
+      "growth": "4,819",
+      "what": [
+        "先看仓库再动手，能复用就不新写",
+        "一个技能文件，装进 20 个 Agent"
+      ],
+      "can": [
+        "基准里代码少 53%，Token 少 45%",
+        "98% 高风险逻辑自动带上测试"
+      ],
+      "who": [
+        "被 Agent 代码洪水淹过的团队",
+        "想把审查标准固化下来的开发者"
+      ],
+      "tags": ["极简代码", "基准实测", "MIT"],
+      "_research": {
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      }
+    },
+    {
+      "file": "08-diagram-design",
+      "icon": "diagram",
+      "no": 8,
+      "owner": "cathrynlavery",
+      "repo": "diagram-design",
+      "lang": "HTML",
+      "coverIntro": "编辑级图表排第八",
+      "coverTags": ["图表", "Skills"],
+      "pitch": "让 Agent 画出杂志级图表",
+      "total": "79,719",
+      "growth": "4,816",
+      "what": [
+        "54 种图型，每种三档风格直出",
+        "一个 HTML 文件，双击就能看"
+      ],
+      "can": [
+        "扒你的网站配色字体，图随品牌走",
+        "Mermaid、draw.io 旧图一键重画"
+      ],
+      "who": [
+        "嫌 Mermaid 太丑的工程师和博主",
+        "想要品牌一致的团队文档作者"
+      ],
+      "tags": ["54 种图型", "品牌定制", "MIT"],
+      "_research": {
+        "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+      }
+    }
+  ]
+}

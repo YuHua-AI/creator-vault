@@ -186,6 +186,52 @@ const ICONS = {
       <circle cx="43" cy="0" r="2.5" fill="#3EE8B0" stroke="none"/>
       <circle cx="0" cy="43" r="2.5" fill="#35D0FF" stroke="none"/>
       <circle cx="-43" cy="0" r="2.5" fill="#35D0FF" stroke="none"/></g>`,
+  // Bot 舰队 IDE：下带双工作区 + 上浮协调者面板（orca，与日榜库同款）
+  orca: `<g id="ic-orca" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-8" width="108" height="62" rx="10" fill="#12294D"/>
+      <line x1="-54" y1="8" x2="54" y2="8" stroke="#5B8CFF" opacity="0.8"/>
+      <rect x="-46" y="16" width="40" height="32" rx="4"/>
+      <rect x="6" y="16" width="40" height="32" rx="4"/>
+      <rect x="-22" y="-52" width="44" height="38" rx="9" fill="#12294D"/>
+      <circle cx="-11" cy="-33" r="4.5" fill="#3EE8B0" stroke="none"/>
+      <circle cx="11" cy="-33" r="4.5" fill="#3EE8B0" stroke="none"/>
+      <path d="M-8 -21 H8"/>
+      <line x1="0" y1="-14" x2="0" y2="-8"/></g>`,
+
+  // 网页抓取：浏览器窗 + 下探漏斗（firecrawl，与日榜库同款）
+  scraper: `<g id="ic-scraper" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-46" y="-46" width="92" height="46" rx="7" fill="#12294D"/>
+      <line x1="-46" y1="-32" x2="46" y2="-32"/>
+      <circle cx="-37" cy="-39" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-28" cy="-39" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="-30" y1="-20" x2="12" y2="-20"/>
+      <line x1="20" y1="-20" x2="36" y2="-20"/>
+      <path d="M-40 4 H40 L6 28 V42 H-6 V28 Z" fill="#12294D"/>
+      <line x1="18" y1="34" x2="44" y2="34" stroke="#3EE8B0"/>
+      <line x1="18" y1="46" x2="38" y2="46" stroke="#3EE8B0"/></g>`,
+
+  // 少写代码：代码窗里被划掉的行只留一行（ponytail 的懒人老哥，与日榜库同款）
+  mincode: `<g id="ic-mincode" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-38" width="108" height="76" rx="9" fill="#12294D"/>
+      <line x1="-54" y1="-20" x2="54" y2="-20"/>
+      <circle cx="-44" cy="-29" r="2.5" fill="#35D0FF" stroke="none"/>
+      <circle cx="-35" cy="-29" r="2.5" fill="#3EE8B0" stroke="none"/>
+      <line x1="-38" y1="-6" x2="16" y2="-6" stroke="#5B8CFF" opacity="0.55"/>
+      <line x1="-46" y1="-13" x2="24" y2="1" stroke="#5B8CFF" opacity="0.35" stroke-width="2.5"/>
+      <line x1="-38" y1="12" x2="6" y2="12" stroke="#5B8CFF" opacity="0.55"/>
+      <line x1="-46" y1="5" x2="14" y2="19" stroke="#5B8CFF" opacity="0.35" stroke-width="2.5"/>
+      <line x1="-38" y1="29" x2="22" y2="29" stroke="#3EE8B0" stroke-width="4.5"/></g>`,
+
+  // 编辑级图表：画布 + 连线双节点（diagram-design，与日榜库同款）
+  diagram: `<g id="ic-diagram" fill="none" stroke="#35D0FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-54" y="-42" width="108" height="84" rx="10" fill="#12294D"/>
+      <rect x="-40" y="-30" width="34" height="22" rx="5" stroke="#5B8CFF"/>
+      <rect x="8" y="8" width="34" height="22" rx="5" fill="#3EE8B0" fill-opacity="0.25" stroke="#3EE8B0"/>
+      <path d="M-23 -8 V-1 H25 V8"/>
+      <path d="M20 3 L25 8 L30 3" stroke="#3EE8B0"/>
+      <line x1="-34" y1="16" x2="-8" y2="16" stroke="#5B8CFF" opacity="0.7"/>
+      <line x1="-34" y1="27" x2="-18" y2="27" stroke="#5B8CFF" opacity="0.45"/></g>`,
+
 };
 
 module.exports = { ICONS };
