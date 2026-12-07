@@ -1,0 +1,246 @@
+{
+  "day": "20261205",
+  "period": "2026.12.05",
+  "_source": {
+    "url": "https://git-homed.org/trending",
+    "updatedAt": "2026-12-05 10:57 UTC",
+    "window": "滚动 24 小时"
+  },
+  "subtitle": "今日涨星最快的 8 个开源项目",
+  "subtitleHighlight": "榜首换人，三个新面孔同日杀入",
+  "cards": [
+    {
+      "file": "01-orca",
+      "icon": "orca",
+      "no": 1,
+      "owner": "stablyai",
+      "repo": "orca",
+      "lang": "TypeScript",
+      "coverIntro": "Agent IDE 空降榜首",
+      "coverTags": ["Agent", "IDE"],
+      "pitch": "把 Bot 装进你的 Agent IDE",
+      "total": "157,307",
+      "growth": "2,327",
+      "what": [
+        "在 Slack、Linear、GitHub 里派活给 Bot",
+        "跑在你自己的 Claude Code 或 Codex 上"
+      ],
+      "can": [
+        "协调者带多个 worker 并行开工作区",
+        "手机上也能派活，进度一个 tab 可看",
+        "全平台开源，自带什么都用自己的"
+      ],
+      "who": [
+        "想把 Agent 塞进工作流的开发团队",
+        "在手机上也要盯 Agent 干活的人"
+      ],
+      "tags": ["新面孔", "六连庄终结者", "MIT"],
+      "_research": {
+        "desc": "Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools."
+      }
+    },
+    {
+      "file": "02-strata",
+      "icon": "strata",
+      "no": 2,
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "lang": "C++",
+      "coverIntro": "本地推理引擎杀入第二",
+      "coverTags": ["推理", "本地部署"],
+      "pitch": "大模型塞进你的消费级硬件",
+      "total": "51,390",
+      "growth": "787",
+      "what": [
+        "Windows、Linux、Mac 一键安装就跑",
+        "Intel、AMD、Nvidia、Apple 全硬件支持"
+      ],
+      "can": [
+        "笔记本台式机手机平板都能跑",
+        "不挑显卡，没有 N 卡也能上大模型"
+      ],
+      "who": [
+        "想在旧电脑上跑大模型的人",
+        "不想为推理再买设备的团队"
+      ],
+      "tags": ["新面孔", "全硬件", "一键安装"],
+      "_research": {
+        "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+      }
+    },
+    {
+      "file": "03-superpowers",
+      "icon": "flow",
+      "no": 3,
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "coverIntro": "方法论老将守住第三",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "让 Agent 先想清楚再写码",
+      "total": "333,045",
+      "growth": "773",
+      "what": [
+        "一套可组合的软件开发方法论技能集",
+        "Claude Code 官方插件市场一键装"
+      ],
+      "can": [
+        "先问清需求，再出规格与实施计划",
+        "拆给子代理照计划干，自主跑数小时"
+      ],
+      "who": [
+        "想让 Agent 按工程流程交付的团队",
+        "用任意 CLI 的独立开发者"
+      ],
+      "tags": ["开发方法论", "TDD", "子代理"],
+      "_research": {
+        "desc": "An agentic skills framework & software development methodology that works."
+      }
+    },
+    {
+      "file": "04-voicestudio",
+      "icon": "voicestudio",
+      "no": 4,
+      "owner": "debpalash",
+      "repo": "VoiceStudio",
+      "lang": "Python",
+      "coverIntro": "本机语音棚空降第四",
+      "coverTags": ["语音", "本地部署"],
+      "pitch": "AI 语音棚，装在自己电脑里",
+      "total": "123,196",
+      "growth": "738",
+      "what": [
+        "克隆、配音、转写、口述，全在本地",
+        "646 种语言，离线也能跑"
+      ],
+      "can": [
+        "笔记本、台式机、手机平板都能装",
+        "配音、旁白、听写一条龙不出网"
+      ],
+      "who": [
+        "要做多语言配音的创作者",
+        "语音数据不想上云的团队"
+      ],
+      "tags": ["新面孔", "646 种语言", "全本地"],
+      "_research": {
+        "desc": "AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more."
+      }
+    },
+    {
+      "file": "05-ecc",
+      "icon": "ecchub",
+      "no": 5,
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "lang": "JavaScript",
+      "coverIntro": "Agent 作业系统回到第五",
+      "coverTags": ["Agent", "工程化"],
+      "pitch": "给 Agent 装一整套作业系统",
+      "total": "316,774",
+      "growth": "729",
+      "what": [
+        "72 个 Agent、328 个技能、99 条命令",
+        "记忆、安全、研究先行，一套配齐"
+      ],
+      "can": [
+        "按计划、实现、复盘的固定流程干活",
+        "Claude Code、Codex、Cursor 都能接"
+      ],
+      "who": [
+        "想把 Agent 用出工程范儿的开发者",
+        "要给团队立 Agent 规范的负责人"
+      ],
+      "tags": ["回榜", "多端适配", "MIT"],
+      "_research": {
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+      }
+    },
+    {
+      "file": "06-hallmark",
+      "icon": "uiwin",
+      "no": 6,
+      "owner": "Nutlope",
+      "repo": "hallmark",
+      "lang": "CSS",
+      "coverIntro": "反 AI 味设计退到第六",
+      "coverTags": ["设计", "Skills"],
+      "pitch": "拒绝看起来像 AI 做的",
+      "total": "67,067",
+      "growth": "728",
+      "what": [
+        "50 套材质主题，页面围绕访客目标搭建",
+        "专治标题 eyebrow、彩色单词这类破绽"
+      ],
+      "can": [
+        "浏览器里真实 lint，机器味无处可藏",
+        "redesign 翻新页面，audit 只查不改"
+      ],
+      "who": [
+        "页面总被一眼看穿是 AI 做的开发者",
+        "要交付高级感页面的独立开发者"
+      ],
+      "tags": ["50 套主题", "去 AI 味", "v2"],
+      "_research": {
+        "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex. Made by Together AI."
+      }
+    },
+    {
+      "file": "07-diagram-design",
+      "icon": "diagram",
+      "no": 7,
+      "owner": "cathrynlavery",
+      "repo": "diagram-design",
+      "lang": "HTML",
+      "coverIntro": "编辑级图表退到第七",
+      "coverTags": ["图表", "Skills"],
+      "pitch": "让 Agent 画出杂志级图表",
+      "total": "79,348",
+      "growth": "707",
+      "what": [
+        "54 种图型，每种三档风格直出",
+        "一个 HTML 文件，双击就能看"
+      ],
+      "can": [
+        "扒你的网站配色字体，图随品牌走",
+        "Mermaid、draw.io 旧图一键重画"
+      ],
+      "who": [
+        "嫌 Mermaid 太丑的工程师和博主",
+        "想要品牌一致的团队文档作者"
+      ],
+      "tags": ["54 种图型", "品牌定制", "MIT"],
+      "_research": {
+        "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+      }
+    },
+    {
+      "file": "08-skills",
+      "icon": "skillfile",
+      "no": 8,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "真工程师技能集守住第八",
+      "coverTags": ["技能集", "Skills"],
+      "pitch": "从我的 .agents 目录直接搬",
+      "total": "339,962",
+      "growth": "694",
+      "what": [
+        "一批真实工程里磨出来的技能",
+        "装进你自己的 Agent 目录就能用"
+      ],
+      "can": [
+        "按场景挑着装，不必整套吞下",
+        "写码、审查、发布各环节都有覆盖"
+      ],
+      "who": [
+        "想抄专业玩家配置的开发者",
+        "在搭自己技能库的 Agent 用户"
+      ],
+      "tags": ["技能集", "开箱即用", "守榜"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    }
+  ]
+}
