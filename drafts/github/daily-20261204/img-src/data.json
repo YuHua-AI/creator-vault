@@ -1,0 +1,245 @@
+{
+  "day": "20261204",
+  "period": "2026.12.04",
+  "_source": {
+    "url": "https://git-homed.org/trending",
+    "updatedAt": "2026-12-04 10:57 UTC",
+    "window": "滚动 24 小时"
+  },
+  "subtitle": "今日涨星最快的 8 个开源项目",
+  "subtitleHighlight": "hallmark 冲到第二，firecrawl 升至第三",
+  "cards": [
+    {
+      "file": "01-claude-bughunter",
+      "icon": "bughunt",
+      "no": 1,
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "lang": "Python",
+      "coverIntro": "红队包榜首六连庄",
+      "coverTags": ["安全", "Skills"],
+      "pitch": "连庄榜主，优势还在扩大",
+      "total": "34,993",
+      "growth": "1,422",
+      "what": [
+        "85 个技能 + 16 个斜杠命令的红队工具箱",
+        "打法从 681 份已披露报告提炼而来"
+      ],
+      "can": [
+        "按漏洞类自动带出检测思路与绕过表",
+        "M365、Okta、vCenter 等企业链全覆盖"
+      ],
+      "who": [
+        "授权范围内的红队与安全工程师",
+        "想按实战案例学 Web 安全的开发者"
+      ],
+      "tags": ["多期榜首", "红队技能", "24 类漏洞"],
+      "_research": {
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes"
+      }
+    },
+    {
+      "file": "02-hallmark",
+      "icon": "uiwin",
+      "no": 2,
+      "owner": "Nutlope",
+      "repo": "hallmark",
+      "lang": "CSS",
+      "coverIntro": "反 AI 味设计冲到第二",
+      "coverTags": ["设计", "Skills"],
+      "pitch": "拒绝看起来像 AI 做的",
+      "total": "66,597",
+      "growth": "1,039",
+      "what": [
+        "50 套材质主题，页面围绕访客目标搭建",
+        "专治标题 eyebrow、彩色单词这类破绽"
+      ],
+      "can": [
+        "浏览器里真实 lint，机器味无处可藏",
+        "redesign 翻新页面，audit 只查不改"
+      ],
+      "who": [
+        "页面总被一眼看穿是 AI 做的开发者",
+        "要交付高级感页面的独立开发者"
+      ],
+      "tags": ["50 套主题", "去 AI 味", "v2"],
+      "_research": {
+        "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex. Made by Together AI. Fifty themes, browser lint against machine-made tells, redesign and audit commands."
+      }
+    },
+    {
+      "file": "03-firecrawl",
+      "icon": "scraper",
+      "no": 3,
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "lang": "TypeScript",
+      "coverIntro": "网页知识基建升到第三",
+      "coverTags": ["爬虫", "MCP"],
+      "pitch": "把网页变成 Agent 能吃的 Markdown",
+      "total": "216,622",
+      "growth": "966",
+      "what": [
+        "抓取、爬站、站点地图一条龙",
+        "550+ 数据源统一一个 API 接"
+      ],
+      "can": [
+        "本地二进制就跑，不要数据库容器",
+        "一条命令注册进 Claude Code 等 MCP"
+      ],
+      "who": [
+        "给 Agent 喂网页资料的开发者",
+        "要批量抓站建知识库的团队"
+      ],
+      "tags": ["MCP", "自托管", "550+ 数据源"],
+      "_research": {
+        "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+      }
+    },
+    {
+      "file": "04-superpowers",
+      "icon": "flow",
+      "no": 4,
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "coverIntro": "方法论老将掉出前三",
+      "coverTags": ["方法论", "Skills"],
+      "pitch": "让 Agent 先想清楚再写码",
+      "total": "332,560",
+      "growth": "904",
+      "what": [
+        "一套可组合的软件开发方法论技能集",
+        "Claude Code 官方插件市场一键装"
+      ],
+      "can": [
+        "先问清需求，再出规格与实施计划",
+        "拆给子代理照计划干，自主跑数小时"
+      ],
+      "who": [
+        "想让 Agent 按工程流程交付的团队",
+        "用任意 CLI 的独立开发者"
+      ],
+      "tags": ["开发方法论", "TDD", "子代理"],
+      "_research": {
+        "desc": "An agentic skills framework & software development methodology that works."
+      }
+    },
+    {
+      "file": "05-ghost-downloader-3",
+      "icon": "getdown",
+      "no": 5,
+      "owner": "XiaoYouChR",
+      "repo": "Ghost-Downloader-3",
+      "lang": "Python",
+      "coverIntro": "下载器回榜第五",
+      "coverTags": ["下载器", "全平台"],
+      "pitch": "一个下载器，装下所有协议",
+      "total": "24,591",
+      "growth": "833",
+      "what": [
+        "HTTP、BT、FTP、m3u8、eD2k 全都吃",
+        "YouTube、B 站可挑清晰度和字幕"
+      ],
+      "can": [
+        "浏览器插件跟着视频出下载按钮",
+        "兼容 aria2 RPC，断点续传不丢进度"
+      ],
+      "who": [
+        "受不了装五个下载器的人",
+        "经常批量下视频和镜像源的人"
+      ],
+      "tags": ["回榜", "插件化", "aria2 RPC"],
+      "_research": {
+        "desc": "The only downloader you need. 下载器的集大成者。"
+      }
+    },
+    {
+      "file": "06-diagram-design",
+      "icon": "diagram",
+      "no": 6,
+      "owner": "cathrynlavery",
+      "repo": "diagram-design",
+      "lang": "HTML",
+      "coverIntro": "编辑级图表守住第六",
+      "coverTags": ["图表", "Skills"],
+      "pitch": "让 Agent 画出杂志级图表",
+      "total": "78,931",
+      "growth": "759",
+      "what": [
+        "54 种图型，每种三档风格直出",
+        "一个 HTML 文件，双击就能看"
+      ],
+      "can": [
+        "扒你的网站配色字体，图随品牌走",
+        "Mermaid、draw.io 旧图一键重画"
+      ],
+      "who": [
+        "嫌 Mermaid 太丑的工程师和博主",
+        "想要品牌一致的团队文档作者"
+      ],
+      "tags": ["54 种图型", "品牌定制", "MIT"],
+      "_research": {
+        "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+      }
+    },
+    {
+      "file": "07-skills",
+      "icon": "skillfile",
+      "no": 7,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "coverIntro": "真工程师技能集升到第七",
+      "coverTags": ["技能集", "Skills"],
+      "pitch": "从我的 .agents 目录直接搬",
+      "total": "338,897",
+      "growth": "743",
+      "what": [
+        "一批真实工程里磨出来的技能",
+        "装进你自己的 Agent 目录就能用"
+      ],
+      "can": [
+        "按场景挑着装，不必整套吞下",
+        "写码、审查、发布各环节都有覆盖"
+      ],
+      "who": [
+        "想抄专业玩家配置的开发者",
+        "在搭自己技能库的 Agent 用户"
+      ],
+      "tags": ["技能集", "开箱即用", "守榜"],
+      "_research": {
+        "desc": "Skills for Real Engineers. Straight from my .agents directory."
+      }
+    },
+    {
+      "file": "08-autoclip",
+      "icon": "autoclip",
+      "no": 8,
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "lang": "Python",
+      "coverIntro": "AI 剪辑守住第八",
+      "coverTags": ["AI 剪辑", "本地"],
+      "pitch": "一个链接，一键出片",
+      "total": "21,913",
+      "growth": "694",
+      "what": [
+        "长视频自动找高光、剪成短视频",
+        "字幕、封面、发布文案一次生成"
+      ],
+      "can": [
+        "本地渲染不上传，LLM 成本几毛钱",
+        "抖音、小红书、TikTok 尺寸一键切"
+      ],
+      "who": [
+        "播客、访谈、游戏主播等创作者",
+        "想批量出切片又重视隐私的人"
+      ],
+      "tags": ["自动剪辑", "本地优先", "MCP"],
+      "_research": {
+        "desc": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing."
+      }
+    }
+  ]
+}
