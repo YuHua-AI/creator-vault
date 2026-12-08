@@ -49,9 +49,9 @@ status → 阶段映射：
 配图（cover + 分节插图，阶段 3 内完成，不拖到终审后；**由 AI 自己生成**）：
 
 - **命名**：主图 `cover.jpg`，分节插图 `01-xxx.jpg` 递增（xxx 用小节关键词，如 `01-铁三角分工.jpg`）
-- **先列清单再出图**：AI 按正文小节给出插图清单（哪几节配图、各画什么、封面画什么），与用户确认后再产出，避免整批返工
+- **先选主题并列清单再出图**：AI 按文章题材推荐配图主题预设（`neon-dark` 深蓝霓虹 / `eink-paper` 墨水屏纸感 / `swiss-clean` 白底极简，规格见 `references/illustration-spec.md`），并按正文小节给出插图清单（哪几节配图、各画什么、封面画什么），与用户确认后再产出，避免整批返工
 - **生成管线（AI 执行）**：AI 手写 SVG 设计稿存文章目录 `img-src/`（源码留存，可改可重渲）→ `node .claude/skills/write-article/scripts/render-img.js <in.svg> <out.jpg>` 用 headless Chrome 渲染成 JPG 落到 `img/`，正文以 `img/…` 相对路径引用
-- **风格一致**：全系列共用一套设计语言（深蓝霓虹线框风：`#0A1826` 底 + 青色发光描边 + 青绿强调 + 顶部胶囊 + 底部金句），规格与可复用图形库见 `references/illustration-spec.md`，新图照规格画；封面尤其要成体系
+- **风格一致**：同一篇文章内封面与所有分节插图统一使用选定的主题预设；封面尤其要成体系
 - **提交节奏**：配图随本批改动在收尾时统一 commit（遵循「改动先积累，收尾时统一 commit」）
 
 frontmatter 必带（`platform` 可选）：
@@ -66,14 +66,19 @@ platform: [公众号, 掘金]
 ---
 ```
 
-写作规范要点（规则持续沉淀在本 skill 的 `references/writing-rules.md`，以该文件为准）：
+写作规范要点（负面红线见 `references/writing-rules.md`，正向文风与标题公式见 `references/voice-and-titles.md`，以两文件为准）：
 
+- **标题竞稿（必做）**：起草或定稿前，按 `references/voice-and-titles.md` 输出 **3 个不同切入点的候选标题**（搜索精准型 / 反差钩子型 / 问题结论型）供用户挑选，再写入 `title` 并配套打磨 `digest`
 - 正文不以一级标题开头：标题已放 frontmatter `title`（进公众号标题栏/各平台标题位），正文再放 H1 会重复；正文小标题从 `##` 起
 - 面向移动端碎片化阅读：段落短（3~5 行内），金句/结论前置，小标题分节
 - 中英文与数字之间加空格，全角标点
 - 代码块给最小可运行示例（各平台渲染主题不同，以平台实际效果为准）
 - 正文不写平台特定话术（「点击关注」「进入合集」等）——站外分发的引导统一由 `published/<专题>/footer.md` 在交付时拼接，正文保持平台中立
 - 文章草稿绝不能写进 `wiki/`（双体系分界）
+
+出稿前自动质检（阶段 3 收尾 & 阶段 5 推草稿前必跑）：
+
+- 运行 `node .claude/skills/write-article/scripts/lint-article.js <文章文件夹>`，自动校验 frontmatter、digest 字数与论文腔、无 H1、unslop 红线、插图存在性、`collection` 与 `links.json` 匹配、基础脱敏扫描
 
 改稿循环：
 
